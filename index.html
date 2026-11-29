@@ -700,23 +700,23 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 text-left">
             <div onclick="selectQuizMode('practice')" id="mode-card-practice" class="cursor-pointer rounded-2xl border-2 border-indigo-600 bg-indigo-50/50 p-5 transition relative">
               <div class="flex items-center justify-between mb-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-indigo-600 text-white text-xs font-bold">Paket A &bull; Mode Belajar</span>
+                <span class="px-2.5 py-0.5 rounded-lg bg-indigo-600 text-white text-xs font-bold">Mode Belajar</span>
                 <span class="w-5 h-5 rounded-full border-4 border-indigo-600 bg-white"></span>
               </div>
               <h3 class="font-display font-bold text-base text-slate-900">Mode Belajar (Pembahasan Langsung)</h3>
               <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                Menggunakan <strong>Paket Wacana A (50 Soal)</strong>. Pembahasan langsung tampil setelah memilih jawaban agar kamu segera memahami alur penalarannya.
+                Menyajikan <strong>50 soal HOTS bacaan panjang multi-paragraf</strong> dengan pembahasan langsung setelah memilih jawaban agar kamu segera memahami alur penalaran dan kaidah kebahasaannya.
               </p>
             </div>
 
             <div onclick="selectQuizMode('exam')" id="mode-card-exam" class="cursor-pointer rounded-2xl border-2 border-slate-200 bg-white hover:border-slate-300 p-5 transition relative">
               <div class="flex items-center justify-between mb-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">Paket B &bull; Mode CBT (90 Menit)</span>
+                <span class="px-2.5 py-0.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">Mode CBT (90 Menit)</span>
                 <span class="w-5 h-5 rounded-full border-2 border-slate-300 bg-white"></span>
               </div>
               <h3 class="font-display font-bold text-base text-slate-900">Mode CBT (Simulasi Ujian 90 Menit)</h3>
               <p class="text-xs text-slate-600 mt-1 leading-relaxed">
-                Menggunakan <strong>Paket Wacana B (50 Soal Berbeda)</strong> dengan timer hitung mundur 90 menit, navigator nomor 1–50, penanda ragu-ragu, dan analisis skor per topik.
+                Menyajikan <strong>50 soal HOTS dengan wacana, rumusan pertanyaan, dan opsi berbeda</strong>, lengkap dengan timer hitung mundur 90 menit, navigator nomor 1–50, penanda ragu-ragu, dan rekap skor per materi.
               </p>
             </div>
           </div>
@@ -769,7 +769,7 @@
                 Soal 1 / 50
               </span>
               <span id="q-packet-badge" class="px-2.5 py-1 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 font-extrabold text-xs">
-                Paket A
+                Mode Belajar
               </span>
               <span id="q-topic-badge" class="px-3 py-1 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs">
                 Argumentasi
@@ -1371,25 +1371,25 @@
       arg2: {
         title: 'Wacana 2 (Teks Argumentasi): Akselerasi Kecerdasan Buatan dan Kesenjangan Infrastruktur Wilayah 3T',
         html: `
-          <p><strong>[Paragraf 1]</strong> (1) Integrasi teknologi kecerdasan buatan dalam ekosistem pembelajaran nasional diproyeksikan mampu mengakselerasi pemerataan mutu pendidikan hingga wilayah tertinggal, terdepan, dan terluar (3T). (2) Jika infrastruktur jaringan internet berkecepatan tinggi belum merata di seluruh kepulauan, maka potensi pemanfaatan platform adaptif tersebut tidak akan berjalan optimal. (3) Bagi sekolah-sekolah di pelosok daerah yang ingin mengadopsi sistem pembelajaran digital wajib memperbarui sarana kelistrikan dan perangkat dasar terlebih dahulu.</p>
-          <p><strong>[Paragraf 2]</strong> (4) Selain persoalan konektivitas, tantangan krusial transisi ini meliputi kesiapan pedagogis pendidik, ketersediaan <em>hardware</em>, dan strategi menyelaraskan kurikulum berbasis literasi digital. (5) Survei literasi digital pendidikan tahun 2025 mencatat bahwa 68% guru di daerah terpencil belum memperoleh pelatihan pendampingan pemanfaatan kecerdasan buatan secara etis. (6) Tanpa penguatan kapasitas guru, teknologi canggih berisiko hanya menjadi <em>menara gading</em> yang memperlebar jurang ketimpangan belajar antara kota dan desa.</p>
-          <p><strong>[Paragraf 3]</strong> (7) Oleh karena itu, kementerian terkait perlu merancang peta jalan afirmatif yang menempatkan pemerataan infrastruktur dasar dan pelatihan guru sebagai prasyarat utama sebelum mewajibkan digitalisasi penuh di sekolah.</p>
+          <p><strong>[Paragraf 1]</strong> [1] Integrasi teknologi kecerdasan buatan dalam ekosistem pembelajaran nasional diproyeksikan mampu mengakselerasi pemerataan mutu pendidikan hingga wilayah tertinggal, terdepan, dan terluar (3T). [2] Jika infrastruktur jaringan internet berkecepatan tinggi belum merata di seluruh kepulauan, maka potensi pemanfaatan platform adaptif tersebut tidak akan berjalan optimal. [3] Bagi sekolah-sekolah di pelosok daerah yang ingin mengadopsi sistem pembelajaran digital wajib memperbarui sarana kelistrikan dan perangkat dasar terlebih dahulu.</p>
+          <p><strong>[Paragraf 2]</strong> [4] Selain persoalan konektivitas, tantangan krusial transisi ini meliputi kesiapan pedagogis pendidik, ketersediaan <em>hardware</em>, dan strategi menyelaraskan kurikulum berbasis literasi digital. [5] Survei literasi digital pendidikan tahun 2025 mencatat bahwa 68% guru di daerah terpencil belum memperoleh pelatihan pendampingan pemanfaatan kecerdasan buatan secara etis. [6] Tanpa penguatan kapasitas guru, teknologi canggih berisiko hanya menjadi <em>menara gading</em> yang memperlebar jurang ketimpangan belajar antara kota dan desa.</p>
+          <p><strong>[Paragraf 3]</strong> [7] Oleh karena itu, kementerian terkait perlu merancang peta jalan afirmatif yang menempatkan pemerataan infrastruktur dasar dan pelatihan guru sebagai prasyarat utama sebelum mewajibkan digitalisasi penuh di sekolah.</p>
         `
       },
       pers1: {
         title: 'Wacana 3 (Teks Persuasi): Jebakan Transaksi Nontunai dan Budaya Konsumtif Generasi Muda',
         html: `
-          <p><strong>[Paragraf 1]</strong> (1) Kemudahan pembayaran nontunai melalui pemindaian kode respons cepat telah mengubah kebiasaan belanja masyarakat perkotaan secara drastis. (2) Salah satu alasan sistem nirsentuh ini mendorong perilaku konsumtif adalah minimnya friksi psikologis saat melepaskan uang. (3) Ketika bertransaksi menggunakan uang tunai, seseorang melihat langsung lembaran uangnya berpindah tangan dan berkurang jumlahnya sehingga mereka cenderung lebih menyadari batas pengeluarannya. (4) Sebaliknya, pada transaksi digital, pengguna cukup memindai layar dalam hitungan detik tanpa merasakan kehilangan fisik uang secara langsung.</p>
-          <p><strong>[Paragraf 2]</strong> (5) Riset perilaku konsumen digital dalam <em>Jurnal Ekonomi Perilaku</em> (2024) mengungkapkan bahwa dorongan belanja impulsif tidak hanya dipicu oleh kepraktisan aplikasi, melainkan oleh rekayasa promosi seperti potongan harga kilat, poin loyalitas, dan batas waktu promo. (6) Skema diskon tersebut menciptakan ilusi seolah-olah pembeli sedang berhemat, padahal mereka membeli barang yang sebenarnya tidak dibutuhkan. (7) Sebagai sesama pelajar dan generasi muda yang sedang merancang kemandirian finansial, kita tentu tidak ingin tabungan masa depan kita terkuras habis oleh belanja impulsif yang menipu.</p>
-          <p><strong>[Paragraf 3]</strong> (8) Alangkah baiknya kita menetapkan anggaran mingguan terpisah khusus untuk dompet digital dan menerapkan aturan jeda dua puluh empat jam sebelum membeli barang nonprimer. (9) Periksalah riwayat mutasi transaksi setiap akhir pekan agar arus pengeluaran tetap terkendali! (10) Marilah kita ubah teknologi pembayaran digital menjadi alat efisiensi yang cerdas, bukan pintu gerbang pemborosan!</p>
+          <p><strong>[Paragraf 1]</strong> [1] Kemudahan pembayaran nontunai melalui pemindaian kode respons cepat telah mengubah kebiasaan belanja masyarakat perkotaan secara drastis. [2] Salah satu alasan sistem nirsentuh ini mendorong perilaku konsumtif adalah minimnya friksi psikologis saat melepaskan uang. [3] Ketika bertransaksi menggunakan uang tunai, seseorang melihat langsung lembaran uangnya berpindah tangan dan berkurang jumlahnya sehingga mereka cenderung lebih menyadari batas pengeluarannya. [4] Sebaliknya, pada transaksi digital, pengguna cukup memindai layar dalam hitungan detik tanpa merasakan kehilangan fisik uang secara langsung.</p>
+          <p><strong>[Paragraf 2]</strong> [5] Riset perilaku konsumen digital dalam <em>Jurnal Ekonomi Perilaku</em> (2024) mengungkapkan bahwa dorongan belanja impulsif tidak hanya dipicu oleh kepraktisan aplikasi, melainkan oleh rekayasa promosi seperti potongan harga kilat, poin loyalitas, dan batas waktu promo. [6] Skema diskon tersebut menciptakan ilusi seolah-olah pembeli sedang berhemat, padahal mereka membeli barang yang sebenarnya tidak dibutuhkan. [7] Sebagai sesama pelajar dan generasi muda yang sedang merancang kemandirian finansial, kita tentu tidak ingin tabungan masa depan kita terkuras habis oleh belanja impulsif yang menipu.</p>
+          <p><strong>[Paragraf 3]</strong> [8] Alangkah baiknya kita menetapkan anggaran mingguan terpisah khusus untuk dompet digital dan menerapkan aturan jeda dua puluh empat jam sebelum membeli barang nonprimer. [9] Periksalah riwayat mutasi transaksi setiap akhir pekan agar arus pengeluaran tetap terkendali! [10] Marilah kita ubah teknologi pembayaran digital menjadi alat efisiensi yang cerdas, bukan pintu gerbang pemborosan!</p>
         `
       },
       pers2: {
         title: 'Wacana 4 (Teks Persuasi): Krisis Limbah Tekstil Fesyen Cepat Saji dan Gerakan Busana Berkelanjutan',
         html: `
-          <p><strong>[Paragraf 1]</strong> (1) Industri busana cepat saji memproduksi jutaan potong pakaian berharga murah setiap pekan demi mengejar pergantian tren musiman yang sangat singkat. (2) Di balik kemudahan berganti gaya berbusana, tersembunyi krisis ekologis berupa gunungan limbah kain sintetis yang membutuhkan ratusan tahun untuk terurai di tempat pemrosesan akhir. (3) Data Kementerian Lingkungan Hidup mencatat bahwa limbah tekstil menyumbang lebih dari dua juta ton timbulan sampah nasional setiap tahunnya, dan sebagian besar belum terkelola melalui daur ulang.</p>
-          <p><strong>[Paragraf 2]</strong> (4) Mengurangi frekuensi membeli pakaian baru memang terkadang terasa membatasi ekspresi gaya berpakaian. (5) Namun, beralih ke prinsip busana berkelanjutan justru memberi keuntungan ganda: lemari pakaian lebih tertata dengan koleksi berkualitas tinggi yang awet dipakai bertahun-tahun, sekaligus menghemat pengeluaran pribadi hingga puluhan persen. (6) Selain itu, memadupadankan pakaian lama atau memperbaiki jahitan yang rusak terbukti efektif menekan jejak karbon rumah tangga.</p>
-          <p><strong>[Paragraf 3]</strong> (7) Hendaknya kita mulai mempertimbangkan daya tahan bahan dan kebutuhan jangka panjang sebelum tergoda potongan harga busana musiman. (8) Sumbangkanlah pakaian layak pakai yang sudah tidak digunakan ke lembaga sosial atau komunitas daur ulang tekstil! (9) Ayo, jadilah konsumen bijak yang peduli pada kelestarian bumi melalui pilihan busana sehari-hari!</p>
+          <p><strong>[Paragraf 1]</strong> [1] Industri busana cepat saji memproduksi jutaan potong pakaian berharga murah setiap pekan demi mengejar pergantian tren musiman yang sangat singkat. [2] Di balik kemudahan berganti gaya berbusana, tersembunyi krisis ekologis berupa gunungan limbah kain sintetis yang membutuhkan ratusan tahun untuk terurai di tempat pemrosesan akhir. [3] Data Kementerian Lingkungan Hidup mencatat bahwa limbah tekstil menyumbang lebih dari dua juta ton timbulan sampah nasional setiap tahunnya, dan sebagian besar belum terkelola melalui daur ulang.</p>
+          <p><strong>[Paragraf 2]</strong> [4] Mengurangi frekuensi membeli pakaian baru memang terkadang terasa membatasi ekspresi gaya berpakaian. [5] Namun, beralih ke prinsip busana berkelanjutan justru memberi keuntungan ganda: lemari pakaian lebih tertata dengan koleksi berkualitas tinggi yang awet dipakai bertahun-tahun, sekaligus menghemat pengeluaran pribadi hingga puluhan persen. [6] Selain itu, memadupadankan pakaian lama atau memperbaiki jahitan yang rusak terbukti efektif menekan jejak karbon rumah tangga.</p>
+          <p><strong>[Paragraf 3]</strong> [7] Hendaknya kita mulai mempertimbangkan daya tahan bahan dan kebutuhan jangka panjang sebelum tergoda potongan harga busana musiman. [8] Sumbangkanlah pakaian layak pakai yang sudah tidak digunakan ke lembaga sosial atau komunitas daur ulang tekstil! [9] Ayo, jadilah konsumen bijak yang peduli pada kelestarian bumi melalui pilihan busana sehari-hari!</p>
         `
       },
       cerp1: {
@@ -1465,25 +1465,41 @@
       arg2: {
         title: 'Wacana 2 (Teks Argumentasi): Tata Kelola Lumbung Pangan Lokal dan Ketahanan Iklim',
         html: `
-          <p><strong>[Paragraf 1]</strong> (1) Pembangunan lumbung pangan berbasis komoditas lokal di daerah rawan kekeringan diproyeksikan mampu memperkuat ketahanan pangan rumah tangga menghadapi anomali cuaca. (2) Jika sistem irigasi desa dan akses permodalan petani kecil belum dibenahi secara menyeluruh, maka target kemandirian pangan daerah tersebut tidak akan tercapai optimal. (3) Bagi kelompok tani di wilayah lahan kering yang ingin mengembangkan varietas sorgum wajib memperoleh pendampingan teknologi pascapanen terlebih dahulu.</p>
-          <p><strong>[Paragraf 2]</strong> (4) Di samping persoalan irigasi, hambatan utama diversifikasi pangan meliputi ketersediaan mesin pengolah, jaminan serapan pasar, dan strategi mengubah kebiasaan konsumsi masyarakat yang terpusat pada beras. (5) Laporan ketahanan pangan tahun 2025 menunjukkan bahwa 71% petani pangan lokal kesulitan memasarkan hasil panennya karena rantai distribusi masih dikuasai tengkulak. (6) Tanpa perlindungan tata niaga, program diversifikasi pangan berisiko hanya menjadi <em>macan kertas</em> yang tidak menyejahterakan petani.</p>
-          <p><strong>[Paragraf 3]</strong> (7) Oleh karena itu, pemerintah daerah perlu menyusun skema penyerapan hasil panen lokal untuk kebutuhan konsumsi publik sebelum memperluas pembukaan lahan baru.</p>
+          <p><strong>[Paragraf 1]</strong> [1] Pembangunan lumbung pangan berbasis komoditas lokal di daerah rawan kekeringan diproyeksikan mampu memperkuat ketahanan pangan rumah tangga menghadapi anomali cuaca. [2] Jika sistem irigasi desa dan akses permodalan petani kecil belum dibenahi secara menyeluruh, maka target kemandirian pangan daerah tersebut tidak akan tercapai optimal. [3] Bagi kelompok tani di wilayah lahan kering yang ingin mengembangkan varietas sorgum wajib memperoleh pendampingan teknologi pascapanen terlebih dahulu.</p>
+          <p><strong>[Paragraf 2]</strong> [4] Di samping persoalan irigasi, hambatan utama diversifikasi pangan meliputi ketersediaan mesin pengolah, jaminan serapan pasar, dan strategi mengubah kebiasaan konsumsi masyarakat yang terpusat pada beras. [5] Laporan ketahanan pangan tahun 2025 menunjukkan bahwa 71% petani pangan lokal kesulitan memasarkan hasil panennya karena rantai distribusi masih dikuasai tengkulak. [6] Tanpa perlindungan tata niaga, program diversifikasi pangan berisiko hanya menjadi <em>macan kertas</em> yang tidak menyejahterakan petani.</p>
+          <p><strong>[Paragraf 3]</strong> [7] Oleh karena itu, pemerintah daerah perlu menyusun skema penyerapan hasil panen lokal untuk kebutuhan konsumsi publik sebelum memperluas pembukaan lahan baru.</p>
         `
       },
       pers1: {
         title: 'Wacana 3 (Teks Persuasi): Jejak Karbon Limbah Makanan Rumah Tangga',
         html: `
-          <p><strong>[Paragraf 1]</strong> (1) Kebiasaan mengambil porsi makanan berlebih dan menimbun bahan pangan di lemari pendingin hingga kedaluwarsa telah menjadi pemandangan lumrah di meja makan perkotaan. (2) Salah satu penyebab tingginya pemborosan pangan rumah tangga adalah kurangnya perencanaan menu belanja mingguan yang terukur. (3) Ketika seseorang berbelanja bahan makanan tanpa daftar kebutuhan yang jelas, mereka cenderung membeli produk segar secara berlebihan sehingga sebagian berakhir membusuk di tempat sampah. (4) Akibatnya, timbulan sampah organik rumah tangga menumpuk dan melepaskan gas metana yang mempercepat pemanasan global.</p>
-          <p><strong>[Paragraf 2]</strong> (5) Kajian lingkungan dalam <em>Jurnal Ekologi Terapan</em> (2024) menunjukkan bahwa kerugian ekonomi akibat sampah makanan tidak hanya dipicu oleh porsi makan berlebih di restoran, melainkan oleh penyimpanan bahan mentah yang keliru di dapur rumah tangga. (6) Mengurangi kebiasaan menyisakan makanan memang memerlukan kedisiplinan menakar porsi sejak awal. (7) Namun, langkah sederhana ini memberikan keuntungan nyata: anggaran belanja keluarga lebih hemat hingga jutaan rupiah per tahun, sekaligus menjaga kelestarian lingkungan bagi generasi mendatang.</p>
-          <p><strong>[Paragraf 3]</strong> (8) Seharusnya kita mulai menyusun daftar belanja sesuai kebutuhan sepekan dan menerapkan prinsip penyimpanan bahan pangan berdasar urutan masa simpan. (9) Olahlah sisa bahan makanan layak konsumsi menjadi kreasi menu baru daripada langsung membuangnya! (10) Marilah kita hargai setiap butir pangan di piring kita sebagai wujud tanggung jawab terhadap bumi!</p>
+          <p><strong>[Paragraf 1]</strong> [1] Kebiasaan mengambil porsi makanan berlebih dan menimbun bahan pangan di lemari pendingin hingga kedaluwarsa telah menjadi pemandangan lumrah di meja makan perkotaan. [2] Salah satu penyebab tingginya pemborosan pangan rumah tangga adalah kurangnya perencanaan menu belanja mingguan yang terukur. [3] Ketika seseorang berbelanja bahan makanan tanpa daftar kebutuhan yang jelas, mereka cenderung membeli produk segar secara berlebihan sehingga sebagian berakhir membusuk di tempat sampah. [4] Akibatnya, timbulan sampah organik rumah tangga menumpuk dan melepaskan gas metana yang mempercepat pemanasan global.</p>
+          <p><strong>[Paragraf 2]</strong> [5] Kajian lingkungan dalam <em>Jurnal Ekologi Terapan</em> (2024) menunjukkan bahwa kerugian ekonomi akibat sampah makanan tidak hanya dipicu oleh porsi makan berlebih di restoran, melainkan oleh penyimpanan bahan mentah yang keliru di dapur rumah tangga. [6] Mengurangi kebiasaan menyisakan makanan memang memerlukan kedisiplinan menakar porsi sejak awal. [7] Namun, langkah sederhana ini memberikan keuntungan nyata: anggaran belanja keluarga lebih hemat hingga jutaan rupiah per tahun, sekaligus menjaga kelestarian lingkungan bagi generasi mendatang.</p>
+          <p><strong>[Paragraf 3]</strong> [8] Seharusnya kita mulai menyusun daftar belanja sesuai kebutuhan sepekan dan menerapkan prinsip penyimpanan bahan pangan berdasar urutan masa simpan. [9] Olahlah sisa bahan makanan layak konsumsi menjadi kreasi menu baru daripada langsung membuangnya! [10] Marilah kita hargai setiap butir pangan di piring kita sebagai wujud tanggung jawab terhadap bumi!</p>
         `
       },
       pers2: {
         title: 'Wacana 4 (Teks Persuasi): Keamanan Data Pribadi dan Verifikasi Informasi di Ruang Digital',
         html: `
-          <p><strong>[Paragraf 1]</strong> (1) Meningkatnya layanan perbankan dan administrasi berbasis aplikasi memudahkan berbagai urusan masyarakat modern. (2) Namun, di balik kecepatan akses tersebut, ancaman pencurian identitas dan penipuan rekayasa sosial kian mengintai pengguna yang abai terhadap keamanan akun digital. (3) Data pusat keamanan siber mencatat ribuan laporan peretasan setiap bulan yang sebagian besar bermula dari kebocoran kata sandi lemah dan klik tautan mencurigakan.</p>
-          <p><strong>[Paragraf 2]</strong> (4) Sebagai sesama pengguna aktif internet yang setiap hari berinteraksi di ruang maya, kita tentu tidak ingin tabungan dan reputasi pribadi kita dirusak oleh kelalaian kecil. (5) Menggunakan kombinasi kata sandi unik dan autentikasi dua faktor memang menambah beberapa detik waktu masuk aplikasi, tetapi perlindungan berlapis tersebut mencegah kerugian finansial yang jauh lebih fatal.</p>
-          <p><strong>[Paragraf 3]</strong> (6) Alangkah baiknya kita tidak pernah membagikan kode verifikasi sekali pakai (OTP) kepada siapa pun dengan alasan apa pun. (7) Periksalah selalu alamat situs resmi sebelum memasukkan data pribadi Anda! (8) Ayo, bangun kebiasaan literasi keamanan digital mulai dari perangkat kita sendiri hari ini!</p>
+          <p><strong>[Paragraf 1]</strong> [1] Meningkatnya layanan perbankan dan administrasi berbasis aplikasi memudahkan berbagai urusan masyarakat modern. [2] Namun, di balik kecepatan akses tersebut, ancaman pencurian identitas dan penipuan rekayasa sosial kian mengintai pengguna yang abai terhadap keamanan akun digital. [3] Data pusat keamanan siber mencatat ribuan laporan peretasan setiap bulan yang sebagian besar bermula dari kebocoran kata sandi lemah dan klik tautan mencurigakan.</p>
+          <p><strong>[Paragraf 2]</strong> [4] Sebagai sesama pengguna aktif internet yang setiap hari berinteraksi di ruang maya, kita tentu tidak ingin tabungan dan reputasi pribadi kita dirusak oleh kelalaian kecil. [5] Menggunakan kombinasi kata sandi unik dan autentikasi dua faktor memang menambah beberapa detik waktu masuk aplikasi, tetapi perlindungan berlapis tersebut mencegah kerugian finansial yang jauh lebih fatal.</p>
+          <p><strong>[Paragraf 3]</strong> Oleh karena itu, pemerintah daerah perlu menyusun skema penyerapan hasil panen lokal untuk kebutuhan konsumsi publik sebelum memperluas pembukaan lahan baru.</p>
+        `
+      },
+      pers1: {
+        title: 'Wacana 3 (Teks Persuasi): Jejak Karbon Limbah Makanan Rumah Tangga',
+        html: `
+          <p><strong>[Paragraf 1]</strong> [1] Kebiasaan mengambil porsi makanan berlebih dan menimbun bahan pangan di lemari pendingin hingga kedaluwarsa telah menjadi pemandangan lumrah di meja makan perkotaan. [2] Salah satu penyebab tingginya pemborosan pangan rumah tangga adalah kurangnya perencanaan menu belanja mingguan yang terukur. [3] Ketika seseorang berbelanja bahan makanan tanpa daftar kebutuhan yang jelas, mereka cenderung membeli produk segar secara berlebihan sehingga sebagian berakhir membusuk di tempat sampah. [4] Akibatnya, timbulan sampah organik rumah tangga menumpuk dan melepaskan gas metana yang mempercepat pemanasan global.</p>
+          <p><strong>[Paragraf 2]</strong> [5] Kajian lingkungan dalam <em>Jurnal Ekologi Terapan</em> (2024) menunjukkan bahwa kerugian ekonomi akibat sampah makanan tidak hanya dipicu oleh porsi makan berlebih di restoran, melainkan oleh penyimpanan bahan mentah yang keliru di dapur rumah tangga. [6] Mengurangi kebiasaan menyisakan makanan memang memerlukan kedisiplinan menakar porsi sejak awal. [7] Namun, langkah sederhana ini memberikan keuntungan nyata: anggaran belanja keluarga lebih hemat hingga jutaan rupiah per tahun, sekaligus menjaga kelestarian lingkungan bagi generasi mendatang.</p>
+          <p><strong>[Paragraf 3]</strong> [8] Seharusnya kita mulai menyusun daftar belanja sesuai kebutuhan sepekan dan menerapkan prinsip penyimpanan bahan pangan berdasar urutan masa simpan. [9] Olahlah sisa bahan makanan layak konsumsi menjadi kreasi menu baru daripada langsung membuangnya! [10] Marilah kita hargai setiap butir pangan di piring kita sebagai wujud tanggung jawab terhadap bumi!</p>
+        `
+      },
+      pers2: {
+        title: 'Wacana 4 (Teks Persuasi): Keamanan Data Pribadi dan Verifikasi Informasi di Ruang Digital',
+        html: `
+          <p><strong>[Paragraf 1]</strong> [1] Meningkatnya layanan perbankan dan administrasi berbasis aplikasi memudahkan berbagai urusan masyarakat modern. [2] Namun, di balik kecepatan akses tersebut, ancaman pencurian identitas dan penipuan rekayasa sosial kian mengintai pengguna yang abai terhadap keamanan akun digital. [3] Data pusat keamanan siber mencatat ribuan laporan peretasan setiap bulan yang sebagian besar bermula dari kebocoran kata sandi lemah dan klik tautan mencurigakan.</p>
+          <p><strong>[Paragraf 2]</strong> [4] Sebagai sesama pengguna aktif internet yang setiap hari berinteraksi di ruang maya, kita tentu tidak ingin tabungan dan reputasi pribadi kita dirusak oleh kelalaian kecil. [5] Menggunakan kombinasi kata sandi unik dan autentikasi dua faktor memang menambah beberapa detik waktu masuk aplikasi, tetapi perlindungan berlapis tersebut mencegah kerugian finansial yang jauh lebih fatal.</p>
+          <p><strong>[Paragraf 3]</strong> [6] Alangkah baiknya kita tidak pernah membagikan kode verifikasi sekali pakai (OTP) kepada siapa pun dengan alasan apa pun. [7] Periksalah selalu alamat situs resmi sebelum memasukkan data pribadi Anda! [8] Ayo, bangun kebiasaan literasi keamanan digital mulai dari perangkat kita sendiri hari ini!</p>
         `
       },
       cerp1: {
@@ -2371,119 +2387,119 @@
         topic: 'Argumentasi',
         indicator: 'Menafsirkan makna ungkapan & istilah dalam teks',
         passage: SHARED_PASSAGES_B.arg1,
-        question: 'Maksud ungkapan <em>setengah hati</em> pada kalimat [10] dalam kutipan teks argumentasi di atas adalah...',
+        question: 'Frasa kias <em>setengah hati</em> pada kalimat [10] teks argumentasi di atas paling tepat diartikan sebagai sikap...',
         options: [
-          'Membagi anggaran transportasi menjadi dua bagian yang sama besar antara desa dan kota',
-          'Tidak bersungguh-sungguh atau ragu-ragu dalam membenahi sistem angkutan massal perkotaan',
-          'Menghentikan seluruh proyek pembangunan jalan raya di pinggiran kota',
-          'Memberikan subsidi kendaraan listrik hanya kepada setengah jumlah penduduk kota',
-          'Menyerahkan pengelolaan transportasi umum sepenuhnya kepada komunitas warga'
+          'Membagi porsi pendanaan angkutan umum secara seimbang antara wilayah pinggiran dan pusat kota',
+          'Kurang menunjukkan kesungguhan atau komitmen penuh dalam memperbaiki layanan transportasi publik',
+          'Menangguhkan seluruh rencana pembangunan jalur khusus bus di ruas jalan utama',
+          'Menyalurkan bantuan pembelian kendaraan listrik khusus bagi separuh warga kota',
+          'Melimpahkan pengelolaan armada angkutan massal sepenuhnya kepada swasta tanpa pengawasan'
         ],
         correct: 1,
-        explanation: 'Ungkapan <em>setengah hati</em> bermakna tidak bersungguh-sungguh atau kurang berkomitmen penuh dalam melaksanakan kebijakan.'
+        explanation: 'Dalam konteks kalimat [10], sikap <em>setengah hati</em> merujuk pada ketidakseriusan atau kurangnya komitmen penuh dalam membenahi angkutan massal.'
       },
       {
         id: 2,
         topic: 'Argumentasi',
         indicator: 'Menentukan ide pokok & hubungan antarparagraf',
         passage: SHARED_PASSAGES_B.arg1,
-        question: 'Hubungan gagasan antara Paragraf 1 dan Paragraf 2 dalam Wacana 1 Paket B adalah...',
+        question: 'Bagaimanakah pertautan gagasan antara Paragraf 1 dan Paragraf 2 pada kutipan teks argumentasi tersebut?',
         options: [
-          'Paragraf 1 memuji keberhasilan subsidi mobil listrik, sedangkan Paragraf 2 menolak penggunaan energi bersih.',
-          'Paragraf 1 mengemukakan ketimpangan distribusi subsidi kendaraan pribadi dan kegagalannya mengurai kemacetan, sedangkan Paragraf 2 memperkuatnya dengan kajian Nugroho dkk. (2025) serta alternatif bus listrik.',
-          'Paragraf 1 membahas biaya perawatan sepeda motor, sedangkan Paragraf 2 menjelaskan sejarah transportasi kota.',
-          'Paragraf 1 menyajikan definisi emisi karbon, sedangkan Paragraf 2 membantah perlunya jalur pejalan kaki.',
-          'Paragraf 1 dan Paragraf 2 sama-sama menyarankan peningkatan subsidi bagi pembeli mobil mewah.'
+          'Paragraf 1 menyoroti keberhasilan insentif mobil listrik, sedangkan Paragraf 2 menolak penggunaan energi terbarukan.',
+          'Paragraf 1 mengkritik ketimpangan sasaran subsidi kendaraan pribadi dan dampaknya pada kemacetan, lalu Paragraf 2 menguatkannya dengan temuan studi Nugroho dkk. (2025) serta gagasan pengalihan dana ke bus listrik.',
+          'Paragraf 1 mengulas tarif parkir kendaraan bermotor, sedangkan Paragraf 2 memaparkan sejarah moda transportasi kereta.',
+          'Paragraf 1 mendefinisikan gas rumah kaca, sedangkan Paragraf 2 menyangkal perlunya fasilitas pejalan kaki.',
+          'Paragraf 1 dan Paragraf 2 sama-sama mengusulkan penambahan insentif bagi pembeli mobil mewah pribadi.'
         ],
         correct: 1,
-        explanation: 'Paragraf 1 mengajukan kritik ketimpangan subsidi dan kemacetan, lalu Paragraf 2 menguatkannya dengan bukti kajian dan solusi bus listrik.'
+        explanation: 'Paragraf 1 mengemukakan kritik ketimpangan subsidi dan kemacetan, sedangkan Paragraf 2 menyajikan bukti kajian serta opsi pengalihan anggaran ke bus listrik.'
       },
       {
         id: 3,
         topic: 'Argumentasi',
         indicator: 'Menemukan asumsi tersirat di balik argumen',
         passage: SHARED_PASSAGES_B.arg1,
-        question: 'Pernyataan berikut yang merupakan <strong>asumsi tersirat</strong> di balik argumen penulis pada kalimat [5] dan [7] adalah...',
+        question: 'Anggapan dasar yang tidak ditulis secara eksplisit, tetapi melandasi argumen penulis pada kalimat [5] dan [7], adalah...',
         options: [
-          'Semua pengguna mobil berbahan bakar fosil pasti akan beralih berjalan kaki apabila subsidi dihapus.',
-          'Anggaran publik untuk transportasi seharusnya diprioritaskan pada moda yang mampu mengangkut banyak orang secara efisien dan adil daripada kendaraan pribadi.',
-          'Bus listrik tidak memerlukan infrastruktur pengisian daya maupun perawatan berkala.',
-          'Kemacetan kota hanya disebabkan oleh warga pinggiran yang mengendarai sepeda motor.',
-          'Masyarakat berpenghasilan atas dilarang membeli kendaraan ramah lingkungan.'
+          'Seluruh pengendara mobil berbahan bakar fosil pasti akan berjalan kaki apabila insentif dicabut.',
+          'Dana publik di bidang transportasi lebih tepat diarahkan pada layanan angkutan massal yang merata dan efisien ketimbang mensubsidi kendaraan pribadi.',
+          'Pengoperasian bus listrik tidak membutuhkan stasiun pengisian daya maupun pemeliharaan rutin.',
+          'Kepadatan lalu lintas perkotaan semata-mata dipicu oleh pekerja yang memakai sepeda motor.',
+          'Warga berpenghasilan tinggi dilarang memiliki kendaraan listrik secara hukum.'
         ],
         correct: 1,
-        explanation: 'Argumen penulis bertumpu pada asumsi bahwa dana publik lebih adil dan efektif dialokasikan ke angkutan massal dibanding subsidi kendaraan pribadi.'
+        explanation: 'Penulis mengasumsikan bahwa alokasi anggaran publik akan lebih adil dan berdampak luas jika diperkuat pada angkutan massal dibandingkan subsidi kendaraan pribadi.'
       },
       {
         id: 4,
         topic: 'Argumentasi',
         indicator: 'Mengevaluasi pernyataan yang melemahkan argumen',
         passage: SHARED_PASSAGES_B.arg1,
-        question: 'Manakah pernyataan berikut yang <strong>paling melemahkan</strong> argumen utama penulis pada Wacana 1 Paket B?',
+        question: 'Temuan empiris manakah yang berpotensi <strong>paling melemahkan</strong> pokok argumentasi penulis pada Wacana 1 Paket B?',
         options: [
-          'Data menunjukkan 85% dana insentif transportasi listrik daerah justru dialokasikan untuk pengadaan bus listrik umum dan pembebasan tarif pelajar, bukan untuk mobil pribadi.',
-          'Harga baterai kendaraan listrik di pasar global mengalami penurunan sebesar 10 persen tahun ini.',
-          'Sejumlah ruas jalan protokol di pusat kota mengalami kepadatan pada jam berangkat kerja.',
-          'Pembangunan halte terintegrasi memerlukan koordinasi antara dinas perhubungan dan tata ruang.',
-          'Sebagian warga perkotaan masih memilih menggunakan kendaraan pribadi saat akhir pekan.'
+          'Realisasi anggaran menunjukkan 85% insentif transportasi listrik justru dipakai untuk menambah armada bus listrik umum dan subsidi tarif pelajar, bukan untuk pembelian mobil pribadi.',
+          'Biaya produksi sel baterai kendaraan listrik di pasar internasional turun 10 persen pada tahun berjalan.',
+          'Beberapa ruas jalan arteri di kota mengalami kepadatan kendaraan pada jam berangkat kantor.',
+          'Pembangunan halte transit memerlukan sinkronisasi antara dinas perhubungan dan penataan ruang.',
+          'Sebagian keluarga di kota masih memakai kendaraan pribadi untuk bepergian saat akhir pekan.'
         ],
         correct: 0,
-        explanation: 'Jika fakta menunjukkan 85% insentif ternyata dipakai untuk bus listrik umum dan tarif pelajar (bukan mobil pribadi), klaim ketimpangan penulis langsung melemah.'
+        explanation: 'Klaim utama penulis menyoroti subsidi yang lebih banyak dinikmati pembeli mobil pribadi; bukti bahwa 85% dana justru dialokasikan untuk bus umum dan tarif pelajar melemahkan argumen tersebut.'
       },
       {
         id: 5,
         topic: 'Argumentasi',
         indicator: 'Memperbaiki pemborosan kata (pleonasme)',
         passage: SHARED_PASSAGES_B.arg1,
-        question: 'Pada kalimat [2] Paragraf 1 Wacana 1 Paket B terdapat pemborosan kata (pleonasme) yang ditunjukkan oleh frasa...',
+        question: 'Ketidakefektifan berupa pemborosan kata pada kalimat [2] Paragraf 1 teks argumentasi tersebut terletak pada bagian...',
         options: [
-          '<em>dalam pelaksanaannya</em>, seharusnya diubah menjadi <em>pelaksanaan</em>',
-          '<em>di lapangan</em>, seharusnya dihapus karena tidak baku',
-          '<em>persoalan masalah</em>, seharusnya cukup ditulis <em>persoalan</em> atau <em>masalah</em> saja',
-          '<em>ketimpangan distribusi</em>, seharusnya diganti menjadi <em>distribusi ketimpangan</em>',
-          '<em>anggaran publik</em>, seharusnya diganti menjadi <em>dana anggaran publik</em>'
+          '<em>dalam pelaksanaannya</em>, yang sebaiknya diubah menjadi <em>pelaksanaan</em>',
+          '<em>di lapangan</em>, yang harus dihilangkan karena tidak baku',
+          '<em>persoalan masalah</em>, yang seharusnya cukup memakai salah satu kata (<em>persoalan</em> atau <em>masalah</em>)',
+          '<em>ketimpangan distribusi</em>, yang sebaiknya dibalik menjadi <em>distribusi ketimpangan</em>',
+          '<em>anggaran publik</em>, yang seharusnya ditambah menjadi <em>dana anggaran publik</em>'
         ],
         correct: 2,
-        explanation: 'Gabungan dua kata bersinonim <em>persoalan masalah</em> merupakan pemborosan kata (pleonasme).'
+        explanation: 'Kata <em>persoalan</em> dan <em>masalah</em> bersinonim sehingga pemakaian berdampingan pada kalimat [2] menimbulkan pleonasme.'
       },
       {
         id: 6,
         topic: 'Argumentasi',
         indicator: 'Memperbaiki kalimat tidak efektif (ketiadaan subjek)',
         passage: SHARED_PASSAGES_B.arg2,
-        question: 'Kalimat tidak efektif yang disebabkan oleh <strong>ketidakberadaan subjek</strong> (akibat preposisi di awal kalimat) pada Wacana 2 Paket B ditunjukkan oleh nomor...',
+        question: 'Kalimat pada teks argumentasi tentang tata kelola lumbung pangan yang kehilangan fungsi subjek karena diawali preposisi adalah kalimat nomor...',
         options: [
-          'Kalimat (1)',
-          'Kalimat (2)',
-          'Kalimat (3)',
-          'Kalimat (4)',
-          'Kalimat (5)'
+          'Kalimat [1]',
+          'Kalimat [2]',
+          'Kalimat [3]',
+          'Kalimat [4]',
+          'Kalimat [5]'
         ],
         correct: 2,
-        explanation: 'Kalimat (3) diawali preposisi <em>Bagi</em> pada frasa <em>Bagi kelompok tani di wilayah lahan kering yang ingin mengembangkan varietas sorgum</em> sehingga kehilangan unsur subjek.'
+        explanation: 'Kalimat [3] diawali kata depan <em>Bagi</em> pada frasa <em>Bagi kelompok tani di wilayah lahan kering yang ingin mengembangkan varietas sorgum</em> sehingga subjek gramatikalnya kabur/hilang.'
       },
       {
         id: 7,
         topic: 'Argumentasi',
         indicator: 'Menentukan makna istilah teknis & metafora',
         passage: SHARED_PASSAGES_B.arg2,
-        question: 'Makna istilah <em>diversifikasi</em> pada kalimat (4) dan ungkapan metafora <em>macan kertas</em> pada kalimat (6) Wacana 2 Paket B secara berurutan adalah...',
+        question: 'Arti istilah <em>diversifikasi</em> pada kalimat [4] serta makna kiasan <em>macan kertas</em> pada kalimat [6] pada teks argumentasi tersebut secara berurutan adalah...',
         options: [
-          'pembatasan produksi; program yang sangat ditakuti oleh para tengkulak',
-          'penganekaragaman jenis komoditas pangan; program yang tampak hebat di atas kertas tetapi tidak bertenaga dalam pelaksanaan nyata',
-          'penyeragaman konsumsi beras; kebijakan impor pangan berskala besar',
-          'pengolahan limbah pertanian; lembaga keuangan khusus petani kecil',
-          'pemetaan lahan kering; peraturan daerah yang telah dibatalkan'
+          'pembatasan jenis panen; kebijakan yang sangat ditakuti oleh tengkulak desa',
+          'penganekaragaman komoditas; program yang terlihat megah pada rencana namun tidak memiliki daya dorong nyata di lapangan',
+          'penyeragaman pola makan beras; impor bahan pangan dalam jumlah besar',
+          'daur ulang sisa panen; lembaga pembiayaan khusus petani kecil',
+          'pemetaan tanah kering; regulasi daerah yang sudah dicabut'
         ],
         correct: 1,
-        explanation: '<em>Diversifikasi</em> berarti penganekaragaman, sedangkan <em>macan kertas</em> bermakna sesuatu yang tampak kuat/hebat di atas kertas namun lemah dalam kenyataan.'
+        explanation: '<em>Diversifikasi</em> berarti penganekaragaman, sedangkan <em>macan kertas</em> berarti tampak garang/hebat di atas kertas tetapi lemah dalam kenyataan.'
       },
       {
         id: 8,
         topic: 'Argumentasi',
         indicator: 'Menentukan kalimat inti dari kalimat luas',
         passage: SHARED_PASSAGES_B.arg2,
-        question: 'Kalimat inti yang paling tepat dari kalimat (7) pada Wacana 2 Paket B adalah...',
+        question: 'Unsur inti (Subjek–Predikat–Objek pokok) dari kalimat [7] pada teks argumentasi tentang lumbung pangan adalah...',
         options: [
           'Pemerintah menyusun skema.',
           'Pemerintah daerah perlu menyusun skema penyerapan.',
@@ -2492,7 +2508,7 @@
           'Kebutuhan konsumsi publik di daerah.'
         ],
         correct: 0,
-        explanation: 'Kalimat inti mengambil Subjek pokok (Pemerintah), Predikat transitif pokok (menyusun), dan Objek pokok (skema).'
+        explanation: 'Inti kalimat [7] terdiri atas Subjek pokok (Pemerintah), Predikat transitif pokok (menyusun), dan Objek pokok (skema).'
       },
 
       // Persuasi (9-15)
@@ -2501,55 +2517,55 @@
         topic: 'Persuasi',
         indicator: 'Memperbaiki kesalahan konjungsi korelatif',
         passage: SHARED_PASSAGES_B.pers1,
-        question: 'Perbaikan kesalahan penggunaan konjungsi korelatif pada kalimat (5) Wacana 3 Paket B yang paling tepat adalah...',
+        question: 'Cara paling tepat memperbaiki ketidaktepatan pasangan konjungsi korelatif pada kalimat [5] teks persuasi tentang limbah makanan adalah...',
         options: [
-          'Mengganti kata <em>melainkan</em> dengan kata <em>tetapi juga</em> agar berpasangan baku dengan <em>tidak hanya</em>',
-          'Mengganti kata <em>tidak hanya</em> dengan kata <em>selain dari</em>',
-          'Menghapus kata <em>oleh</em> setelah kata <em>melainkan</em>',
-          'Mengganti kata <em>melainkan</em> dengan kata <em>sehingga</em>',
-          'Mengganti kata <em>tidak hanya</em> dengan kata <em>padahal bukan</em>'
+          'Mengganti kata <em>melainkan</em> menjadi <em>tetapi juga</em> agar selaras dengan pasangan baku <em>tidak hanya</em>',
+          'Mengganti kata <em>tidak hanya</em> menjadi <em>selain dari</em>',
+          'Menghapus kata <em>oleh</em> sesudah kata <em>melainkan</em>',
+          'Mengganti kata <em>melainkan</em> menjadi <em>sehingga</em>',
+          'Mengganti kata <em>tidak hanya</em> menjadi <em>padahal bukan</em>'
         ],
         correct: 0,
-        explanation: 'Konjungsi korelatif <em>tidak hanya...</em> berpasangan baku dengan <em>tetapi juga...</em>.'
+        explanation: 'Bentuk korelatif yang baku berpasangan <em>tidak hanya..., tetapi juga...</em>.'
       },
       {
         id: 10,
         topic: 'Persuasi',
         indicator: 'Menganalisis kesalahan tanda baca intrakalimat',
         passage: SHARED_PASSAGES_B.pers1,
-        question: 'Kesalahan penggunaan tanda baca pada Wacana 3 Paket B terdapat pada kalimat nomor...',
+        question: 'Kekeliruan pemakaian tanda baca pada teks persuasi tentang limbah makanan dijumpai pada kalimat nomor...',
         options: [
-          'Kalimat (1), karena tidak memakai tanda koma setelah kata <em>berlebih</em>',
-          'Kalimat (3), karena tidak membubuhkan tanda koma sebelum konjungsi intrakalimat <em>sehingga</em>',
-          'Kalimat (6), karena tidak memakai tanda titik koma di tengah kalimat',
-          'Kalimat (7), karena menggunakan tanda koma setelah kata <em>Namun</em>',
-          'Kalimat (10), karena diakhiri dengan tanda seru'
+          'Kalimat [1], karena tidak memakai koma setelah kata <em>berlebih</em>',
+          'Kalimat [3], karena tidak menyertakan tanda koma sebelum konjungsi intrakalimat <em>sehingga</em>',
+          'Kalimat [6], karena tidak memakai tanda titik koma di tengah kalimat',
+          'Kalimat [7], karena memakai koma setelah kata <em>Namun</em>',
+          'Kalimat [10], karena diakhiri tanda seru'
         ],
         correct: 1,
-        explanation: 'Konjungsi intrakalimat <em>sehingga</em> pada kalimat (3) wajib didahului tanda koma (,).'
+        explanation: 'Konjungsi intrakalimat <em>sehingga</em> pada kalimat [3] perlu didahului tanda koma (,).'
       },
       {
         id: 11,
         topic: 'Persuasi',
         indicator: 'Menganalisis teknik persuasi kompensasi & rasionalisasi',
         passage: SHARED_PASSAGES_B.pers1,
-        question: 'Strategi persuasi yang digunakan penulis pada kalimat (6) dan (7) Wacana 3 Paket B (mengakui perlunya disiplin lalu menonjolkan penghematan jutaan rupiah dan kelestarian lingkungan) adalah...',
+        question: 'Pada kalimat [6] dan [7] teks persuasi tentang limbah makanan, penulis mengakui perlunya disiplin menakar porsi lalu mengimbanginya dengan penghematan biaya serta manfaat lingkungan. Strategi membujuk tersebut tergolong...',
         options: [
-          'Teknik kompensasi yang dipadukan dengan alasan logis (rasionalisasi)',
-          'Teknik sugesti tanpa memberikan alasan maupun bukti sama sekali',
-          'Teknik konformitas dengan meniru kebiasaan restoran mewah',
-          'Teknik intimidasi dengan mengancam denda bagi pembuang makanan',
-          'Teknik identifikasi dengan mengaku sebagai pemilik toko bahan pangan'
+          'Teknik kompensasi yang diperkuat dengan alasan rasional (rasionalisasi)',
+          'Teknik sugesti murni tanpa argumentasi maupun bukti dampak',
+          'Teknik konformitas dengan meniru standar pelayanan restoran mewah',
+          'Teknik paksaan berupa ancaman denda bagi rumah tangga yang membuang pangan',
+          'Teknik identifikasi dengan menyatakan diri sebagai penjual bahan pangan segar'
         ],
         correct: 0,
-        explanation: 'Menawarkan manfaat penghematan uang dan kelestarian alam sebagai ganti kedisiplinan menakar porsi adalah teknik kompensasi dan rasionalisasi.'
+        explanation: 'Menawarkan manfaat penghematan dan kelestarian lingkungan sebagai imbalan atas kedisiplinan merupakan teknik kompensasi dan rasionalisasi.'
       },
       {
         id: 12,
         topic: 'Persuasi',
         indicator: 'Mengklasifikasikan kalimat saran, arahan, dan ajakan',
         passage: SHARED_PASSAGES_B.pers1,
-        question: 'Klasifikasi jenis kalimat persuasif pada Paragraf 3 Wacana 3 Paket B (kalimat 8, 9, dan 10) secara berurutan adalah...',
+        question: 'Urutan jenis kalimat persuasif pada kalimat [8], [9], dan [10] Paragraf 3 teks persuasi tentang limbah makanan adalah...',
         options: [
           'Kalimat ajakan – kalimat larangan – kalimat saran',
           'Kalimat saran – kalimat arahan – kalimat ajakan',
@@ -2558,55 +2574,55 @@
           'Kalimat perintah – kalimat larangan – kalimat tanya'
         ],
         correct: 1,
-        explanation: 'Kalimat (8) memakai "Seharusnya" (saran), kalimat (9) memakai "Olahlah" (arahan), dan kalimat (10) memakai "Marilah" (ajakan).'
+        explanation: 'Kalimat [8] bermarkah saran ("Seharusnya"), kalimat [9] bermarkah arahan ("Olahlah"), dan kalimat [10] bermarkah ajakan ("Marilah").'
       },
       {
         id: 13,
         topic: 'Persuasi',
         indicator: 'Menganalisis teknik persuasi identifikasi dalam teks',
         passage: SHARED_PASSAGES_B.pers2,
-        question: 'Teknik persuasi yang menonjol pada kalimat (4) Wacana 4 Paket B ("Sebagai sesama pengguna aktif internet yang setiap hari berinteraksi di ruang maya, kita tentu tidak ingin...") adalah...',
+        question: 'Penggunaan sapaan "Sebagai sesama pengguna aktif internet yang setiap hari berinteraksi di ruang maya, kita tentu tidak ingin..." pada kalimat [4] teks persuasi keamanan digital menunjukkan...',
         options: [
-          'Teknik identifikasi, karena penulis menyamakan posisi dirinya dengan pembaca agar terbangun rasa senasib',
-          'Teknik sugesti, karena penulis memaksa pembaca tanpa penjelasan apa pun',
-          'Teknik konformitas, karena penulis merujuk pada aturan perusahaan teknologi asing',
-          'Teknik kompensasi, karena penulis menjanjikan hadiah gawai baru',
-          'Teknik proyeksi, karena penulis membandingkan masa lalu dan masa depan'
+          'Teknik identifikasi, karena penulis menempatkan diri sejajar dan senasib dengan pembaca melalui kata "kita"',
+          'Teknik sugesti, karena penulis memberi perintah mutlak tanpa uraian',
+          'Teknik konformitas, karena penulis mengutip kebijakan perusahaan luar negeri',
+          'Teknik kompensasi, karena penulis menjanjikan hadiah perangkat keras',
+          'Teknik proyeksi, karena penulis membandingkan kondisi masa silam dan masa depan'
         ],
         correct: 0,
-        explanation: 'Sapaan "Sebagai sesama pengguna aktif internet... kita" merupakan ciri khas teknik identifikasi.'
+        explanation: 'Menyamakan posisi penulis dan pembaca sebagai sesama pengguna internet memakai kata "kita" adalah teknik identifikasi.'
       },
       {
         id: 14,
         topic: 'Persuasi',
         indicator: 'Menentukan tindakan nyata yang mencerminkan solusi teks',
         passage: SHARED_PASSAGES_B.pers2,
-        question: 'Tindakan nyata berikut yang PALING mencerminkan solusi dalam Wacana 4 Paket B adalah...',
+        question: 'Langkah konkret yang paling selaras dengan anjuran keamanan digital pada teks persuasi tersebut adalah...',
         options: [
-          'Menggunakan satu kata sandi yang sama dan mudah diingat untuk seluruh akun perbankan dan media sosial.',
-          'Mengaktifkan autentikasi dua faktor, membuat kata sandi unik, memeriksa alamat situs resmi, serta menjaga kerahasiaan kode OTP.',
-          'Mengirimkan kode OTP kepada penelepon yang mengaku sebagai petugas bank agar akun segera diperbarui.',
+          'Memakai satu kata sandi yang sama untuk seluruh layanan keuangan dan media sosial agar mudah diingat.',
+          'Mengaktifkan autentikasi dua faktor, membuat kata sandi unik, memverifikasi alamat situs resmi, dan merahasiakan kode OTP.',
+          'Menyerahkan kode OTP kepada pihak yang menelepon dan mengaku dari bank agar akun tidak diblokir.',
           'Menghapus seluruh aplikasi layanan publik dari ponsel pintar.',
-          'Membagikan tautan undian berhadiah ke seluruh grup percakapan tanpa memeriksa sumbernya.'
+          'Meneruskan tautan hadiah ke berbagai grup percakapan tanpa meneliti sumbernya.'
         ],
         correct: 1,
-        explanation: 'Mengaktifkan autentikasi dua faktor, memakai sandi unik, memeriksa situs resmi, dan menjaga kode OTP sesuai dengan solusi pada teks.'
+        explanation: 'Kata sandi unik, autentikasi dua faktor, cek alamat situs resmi, dan menjaga kerahasiaan OTP merupakan inti solusi pada teks.'
       },
       {
         id: 15,
         topic: 'Persuasi',
         indicator: 'Menentukan ringkasan komprehensif teks persuasi',
         passage: SHARED_PASSAGES_B.pers2,
-        question: 'Ringkasan yang paling tepat mencakup seluruh gagasan pokok Wacana 4 Paket B adalah...',
+        question: 'Pernyataan yang paling tepat merangkum keseluruhan gagasan dalam teks persuasi keamanan digital adalah...',
         options: [
-          'Layanan perbankan digital hanya aman digunakan oleh pakar keamanan siber.',
-          'Ancaman peretasan dan pencurian identitas di ruang digital meningkat akibat kelalaian pengguna sehingga kita diajak menerapkan perlindungan berlapis seperti kata sandi unik, autentikasi dua faktor, dan menjaga kerahasiaan OTP.',
-          'Perusahaan teknologi wajib mengganti seluruh kerugian nasabah yang membagikan kode OTP.',
-          'Penggunaan aplikasi digital sebaiknya dikurangi agar tidak terjadi gangguan jaringan.',
-          'Ribuan laporan peretasan terjadi karena aplikasi perbankan tidak memiliki fitur keamanan.'
+          'Layanan perbankan digital hanya aman dipakai oleh tenaga ahli keamanan siber.',
+          'Risiko pencurian data dan peretasan akun digital meningkat akibat kelalaian sehingga pengguna perlu menerapkan pengamanan berlapis seperti kata sandi unik, autentikasi dua faktor, serta menjaga kode OTP.',
+          'Penyedia aplikasi wajib mengganti seluruh dana nasabah yang membagikan kode OTP kepada pihak lain.',
+          'Penggunaan layanan digital sebaiknya dihentikan agar terhindar dari gangguan jaringan.',
+          'Kasus peretasan terjadi karena sistem aplikasi perbankan tidak memiliki fitur keamanan.'
         ],
         correct: 1,
-        explanation: 'Ringkasan B mencakup masalah ancaman siber, solusi perlindungan berlapis, dan ajakan menjaga keamanan akun.'
+        explanation: 'Ringkasan B merangkum masalah keamanan siber, langkah pengamanan berlapis, dan ajakan menjaga data pribadi.'
       },
 
       // Cerpen (16-26)
@@ -2615,176 +2631,176 @@
         topic: 'Cerpen',
         indicator: 'Menganalisis sudut pandang orang pertama pelaku sampingan',
         passage: SHARED_PASSAGES_B.cerp1,
-        question: 'Sudut pandang yang digunakan pengarang pada Paragraf 1 Wacana 5 Paket B adalah...',
+        question: 'Sudut pandang penceritaan yang tampak jelas pada Paragraf 1 kutipan cerpen tentang Pak Guntur adalah...',
         options: [
-          'Orang pertama pelaku utama, karena tokoh "aku" menjadi pusat konflik kerinduan pada anaknya',
-          'Orang pertama pelaku sampingan, karena tokoh "aku" hadir sebagai saksi yang mengamati dan mengisahkan kehidupan Pak Guntur',
-          'Orang ketiga serba tahu, karena narator memakai nama Pak Guntur dan tahu isi hati putranya',
-          'Orang ketiga terbatas, karena narator hanya mengamati gerak-gerik Rini',
-          'Orang ketiga pengamat, karena tidak ada tokoh "aku" di dalam warung kopi'
+          'Orang pertama pelaku utama, karena tokoh "aku" menjadi tokoh sentral yang merindukan anaknya',
+          'Orang pertama pelaku sampingan, karena tokoh "aku" berperan sebagai pengamat sekaligus pendengar kisah Pak Guntur di warung kopi',
+          'Orang ketiga serba tahu, karena pencerita menyebut nama Pak Guntur dan mengetahui isi hati putranya',
+          'Orang ketiga terbatas, karena pencerita hanya mengikuti gerak-gerik tokoh Rini',
+          'Orang ketiga objektif, karena pencerita tidak hadir sebagai tokoh "aku" di dalam cerita'
         ],
         correct: 1,
-        explanation: 'Tokoh "aku" hadir di warung kopi sebagai saksi dan pendengar kisah hidup tokoh lain (Pak Guntur), yakni orang pertama pelaku sampingan.'
+        explanation: 'Tokoh "aku" hadir sebagai saksi/pendengar kisah Pak Guntur di warung kopi tanpa menjadi pusat konflik utama, sehingga merupakan orang pertama pelaku sampingan.'
       },
       {
         id: 17,
         topic: 'Cerpen',
         indicator: 'Menganalisis teknik penggambaran watak tokoh',
         passage: SHARED_PASSAGES_B.cerp1,
-        question: 'Teknik penggambaran watak tokoh Rini pada awal Paragraf 2 Wacana 5 Paket B dan karakter yang tergambar adalah...',
+        question: 'Karakter tokoh Rini pada awal Paragraf 2 kutipan cerpen tersebut diungkapkan melalui...',
         options: [
-          'Teknik analitik; pengarang menyebutkan secara tersurat bahwa Rini adalah siswi yang dermawan.',
-          'Teknik dramatik melalui tindakan tokoh; Rini digambarkan berempati tinggi, ringan tangan, dan tulus membantu tanpa memedulikan seragamnya yang kotor.',
-          'Teknik dramatik melalui dialog panjang; Rini menasihati pedagang tua agar lebih berhati-hati.',
-          'Teknik analitik melalui deskripsi latar belakang keluarga Rini yang kaya raya.',
-          'Teknik dramatik melalui monolog batin; Rini merasa terpaksa menolong karena dilihat warga.'
+          'Penjelasan langsung oleh pengarang yang menyebut Rini sebagai pelajar dermawan.',
+          'Tindakan nyata tokoh secara dramatik yang memperlihatkan empati, kesigapan menolong, dan ketulusan tanpa peduli seragam kotor.',
+          'Dialog panjang antara Rini dan pedagang sayur mengenai keselamatan jalan.',
+          'Uraian latar belakang kekayaan keluarga tokoh Rini.',
+          'Pikiran batin Rini yang merasa terpaksa membantu karena dilihat banyak orang.'
         ],
         correct: 1,
-        explanation: 'Watak empati dan ketulusan Rini tergambar secara dramatik melalui tindakannya langsung membantu pedagang sayur tua.'
+        explanation: 'Watak peduli dan tulus Rini tergambar secara tidak langsung (dramatik) lewat aksinya memunguti sayuran dan menyelipkan uang.'
       },
       {
         id: 18,
         topic: 'Cerpen',
         indicator: 'Mengidentifikasi majas sinestesia dalam cerpen',
         passage: SHARED_PASSAGES_B.cerp1,
-        question: 'Majas yang terdapat pada frasa bercetak tebal <em>suara juri terdengar begitu tajam</em> pada Paragraf 2 Wacana 5 Paket B adalah...',
+        question: 'Frasa bercetak tebal <em>suara juri terdengar begitu tajam</em> pada Paragraf 2 kutipan cerpen tersebut memanfaatkan majas...',
         options: [
-          'Sinestesia, karena memadukan tanggapan indra pendengaran (suara) dengan indra peraba/perasa (tajam)',
-          'Litotes, karena merendahkan kualitas penilaian juri',
+          'Sinestesia, karena menggabungkan kesan indra pendengaran (suara) dengan indra peraba (tajam)',
+          'Litotes, karena merendahkan bobot penilaian juri lomba',
           'Metonimia, karena mengganti nama juri dengan suaranya',
-          'Pleonasme, karena mengulang dua kata yang maknanya sama',
-          'Paradoks, karena mempertentangkan dua hal yang berlawanan'
+          'Pleonasme, karena mengulang kata bermakna sama',
+          'Paradoks, karena mempertentangkan dua hal yang bertolak belakang'
         ],
         correct: 0,
-        explanation: 'Pertukaran atau pemaduan dua tanggapan indra berbeda (pendengaran dan peraba) merupakan majas sinestesia.'
+        explanation: 'Penggabungan tanggapan dua indra berbeda (pendengaran dan peraba) merupakan majas sinestesia.'
       },
       {
         id: 19,
         topic: 'Cerpen',
         indicator: 'Menganalisis majas sindiran sinisme',
         passage: SHARED_PASSAGES_B.cerp1,
-        question: 'Ucapan ketua panitia yang berujar ketus ("Bagus sekali disiplin waktumu, santai saja terus sampai acara penutupan selesai") pada Paragraf 2 Wacana 5 Paket B mengandung majas...',
+        question: 'Komentar ketus ketua panitia ("Bagus sekali disiplin waktumu, santai saja terus sampai acara penutupan selesai") pada Paragraf 2 kutipan cerpen tersebut mengandung majas...',
         options: [
-          'Sinisme, karena melontarkan sindiran langsung secara ketus yang meragukan kedisiplinan peserta',
-          'Litotes, karena merendahkan diri di hadapan peserta lomba',
-          'Eufemisme, karena memperhalus teguran agar terdengar sopan',
-          'Personifikasi, karena memberi sifat manusia pada acara penutupan',
-          'Simile, karena menggunakan kata pembanding seperti'
+          'Sinisme, karena menyindir secara langsung dengan nada ketus yang meragukan kedisiplinan peserta',
+          'Litotes, karena merendahkan diri di hadapan peserta yang terlambat',
+          'Eufemisme, karena memperhalus teguran agar tidak menyinggung perasaan',
+          'Personifikasi, karena memberi sifat insani pada acara penutupan',
+          'Simile, karena memakai kata pembanding seperti'
         ],
         correct: 0,
-        explanation: 'Sindiran langsung yang diucapkan secara ketus dan menyindir ketidaksungguhan merupakan majas sinisme.'
+        explanation: 'Sindiran langsung yang bernada ketus dan menyindir sikap acuh tak acuh merupakan majas sinisme.'
       },
       {
         id: 20,
         topic: 'Cerpen',
         indicator: 'Menganalisis majas pertentangan litotes',
         passage: SHARED_PASSAGES_B.cerp1,
-        question: 'Ucapan Pak Hasan pada Paragraf 3 Wacana 5 Paket B ("sumbangsih kecil dari orang yang tak punya apa-apa ini hanyalah setetes air...") menggunakan majas...',
+        question: 'Tuturan Pak Hasan pada Paragraf 3 kutipan cerpen tersebut ("sumbangsih kecil dari orang yang tak punya apa-apa ini hanyalah setetes air...") menggunakan majas...',
         options: [
-          'Litotes, karena merendahkan diri dan karyanya demi kesopanan meskipun baru saja meraih juara pertama',
-          'Hiperbola, karena melebih-lebihkan besarnya penghargaan yang ia terima',
-          'Sarkasme, karena menghina para pegiat seni tradisi di desa',
-          'Ironi, karena mengejek panitia penyelenggara acara',
-          'Antitesis, karena mempertentangkan dua kata berlawanan makna'
+          'Litotes, karena merendahkan diri dan perannya demi kesopanan meskipun baru memenangi juara pertama',
+          'Hiperbola, karena membesar-besarkan penghargaan yang baru diraih',
+          'Sarkasme, karena mengecam para seniman tradisi di desa',
+          'Ironi, karena menyindir panitia penyelenggara perlombaan',
+          'Antitesis, karena menyandingkan dua kata yang saling berlawanan'
         ],
         correct: 0,
-        explanation: 'Merendahkan pencapaian sendiri ("sumbangsih kecil", "hanyalah setetes air") demi kesantunan adalah ciri majas litotes.'
+        explanation: 'Menyatakan pencapaian diri secara rendah hati ("sumbangsih kecil", "hanyalah setetes air") merupakan majas litotes.'
       },
       {
         id: 21,
         topic: 'Cerpen',
         indicator: 'Menganalisis latar suasana dan latar tempat/waktu',
         passage: SHARED_PASSAGES_B.cerp2,
-        question: 'Latar suasana serta latar waktu-tempat yang tergambar kuat pada Paragraf 1 Wacana 6 Paket B adalah...',
+        question: 'Perpaduan suasana dan latar tempat-waktu yang menonjol pada Paragraf 1 kutipan cerpen tentang rumah dinas dan stasiun lama adalah...',
         options: [
-          'Suasana haru dan penuh nostalgia; latar tempat rumah dinas tua di samping rel serta stasiun tua menjelang fajar',
-          'Suasana tegang dan mencekam; latar tempat ruang sidang pengadilan pada siang hari',
-          'Suasana riuh dan penuh amarah; latar tempat pasar modern pada sore hari',
-          'Suasana panik akibat bencana alam; latar tempat pelabuhan laut pada tengah malam',
-          'Suasana sinis penuh kecurigaan; latar tempat ruang rapat kantor kota'
+          'Suasana haru bernuansa nostalgia; latar rumah dinas tua dekat rel dan stasiun tua menjelang fajar',
+          'Suasana tegang mencekam; latar ruang sidang pengadilan pada siang hari',
+          'Suasana riuh penuh tawa; latar pusat perbelanjaan modern pada sore hari',
+          'Suasana panik bencana; latar pelabuhan laut pada tengah malam',
+          'Suasana sinis penuh curiga; latar ruang rapat perusahaan pada pagi hari'
         ],
         correct: 0,
-        explanation: 'Album foto memudar, sepucuk surat lama, dan senyum mengenang masa muda membangun suasana haru penuh nostalgia di rumah dinas/stasiun tua menjelang fajar.'
+        explanation: 'Surat lama, album foto memudar, dan kenangan masa muda membangun suasana haru penuh nostalgia di rumah dinas/stasiun tua menjelang fajar.'
       },
       {
         id: 22,
         topic: 'Cerpen',
         indicator: 'Menentukan sebab konflik eksternal antartokoh',
         passage: SHARED_PASSAGES_B.cerp2,
-        question: 'Penyebab utama terjadinya konflik antara Bagas dan Rendra pada Paragraf 2 Wacana 6 Paket B adalah...',
+        question: 'Akar perselisihan antara Bagas dan Rendra pada Paragraf 2 kutipan cerpen tersebut adalah...',
         options: [
-          'Bagas dan Rendra tidak memiliki biaya untuk membayar pajak rumah warisan.',
-          'Perbedaan prinsip antara Bagas yang ingin menjadikan rumah warisan sebagai kafe komersial dan Rendra yang ingin mempertahankan nilai sejarah keluarga.',
-          'Pemerintah kota berencana membongkar stasiun tua dan rumah dinas di sekitarnya.',
-          'Rendra ingin menjual rumah kayu warisan itu kepada pengusaha kafe dari luar kota.',
-          'Bagas menolak tinggal bersama keluarganya di kota kecil tersebut.'
+          'Keduanya tidak sanggup melunasi pajak bangunan rumah warisan.',
+          'Perbedaan sikap antara Bagas yang hendak mengubah rumah warisan menjadi kedai kopi komersial dan Rendra yang ingin menjaga jejak sejarah keluarga.',
+          'Pemerintah daerah merencanakan pembongkaran stasiun lama dan rumah dinas.',
+          'Rendra berniat menjual rumah kayu pusaka kepada investor luar kota.',
+          'Bagas enggan menetap bersama keluarganya di kota tersebut.'
         ],
         correct: 1,
-        explanation: 'Konflik muncul akibat benturan kepentingan komersial (Bagas) dan pelestarian nilai sejarah keluarga (Rendra).'
+        explanation: 'Konflik dipicu perbedaan pandangan antara pemanfaatan komersial (Bagas) dan pelestarian nilai sejarah keluarga (Rendra).'
       },
       {
         id: 23,
         topic: 'Cerpen',
         indicator: 'Menganalisis konflik batin tokoh',
         passage: SHARED_PASSAGES_B.cerp2,
-        question: 'Konflik batin yang dialami tokoh Tari pada Paragraf 3 Wacana 6 Paket B adalah...',
+        question: 'Pergulatan batin yang dihadapi tokoh Tari pada Paragraf 3 kutipan cerpen tersebut berkisar pada...',
         options: [
-          'Pertentangan batin antara kewajiban menjunjung kejujuran akademik dan rasa utang budi kepada sahabat yang selalu membantunya.',
-          'Perselisihan fisik antara Tari dan sahabatnya di depan ruang guru.',
-          'Kekecewaan Tari karena esainya tidak lolos seleksi lomba tingkat sekolah.',
-          'Kemarahan guru pembimbing akibat keterlambatan pengumpulan naskah lomba.',
-          'Kesedihan Tari karena harus pindah ke sekolah baru di kota lain.'
+          'Ketegangan antara sikap jujur melaporkan plagiarisme esai dan rasa balas budi kepada sahabat yang sering menolongnya.',
+          'Pertengkaran terbuka antara Tari dan sahabatnya di depan ruang guru.',
+          'Kekecewaan Tari karena karyanya gagal lolos lomba tingkat sekolah.',
+          'Teguran guru pembimbing akibat keterlambatan menyerahkan naskah lomba.',
+          'Kesedihan Tari karena harus pindah sekolah ke luar daerah.'
         ],
         correct: 0,
-        explanation: 'Dilema antara kejujuran melaporkan plagiarisme dan rasa terima kasih kepada sahabat merupakan konflik batin.'
+        explanation: 'Dilema antara menjunjung kejujuran dan menjaga perasaan sahabat yang telah banyak membantu adalah konflik batin.'
       },
       {
         id: 24,
         topic: 'Cerpen',
         indicator: 'Menentukan tahapan struktur/alur cerpen',
         passage: SHARED_PASSAGES_B.cerp2,
-        question: 'Dilihat dari struktur alur cerita rekaan, pemaparan perbedaan pandangan Bagas dan Rendra pada Paragraf 2 Wacana 6 Paket B menempati tahapan...',
+        question: 'Dalam alur cerita rekaan, munculnya perbedaan kehendak antara Bagas dan Rendra pada Paragraf 2 kutipan cerpen tersebut berada pada tahap...',
         options: [
-          'Orientasi, karena baru memperkenalkan nama tokoh tanpa adanya masalah',
-          'Rising action (pemunculan konflik), karena mulai tampak pertentangan kepentingan yang memicu ketegangan cerita',
-          'Antiklimaks, karena perselisihan keluarga sudah berhasil didamaikan',
-          'Resolusi, karena kedai kopi modern sudah resmi dibuka',
-          'Koda, karena berisi pesan penutup dari pengarang'
+          'Orientasi, karena sekadar memperkenalkan tokoh tanpa konflik',
+          'Rising action (pemunculan konflik), karena mulai terlihat benturan kepentingan yang menggerakkan ketegangan cerita',
+          'Antiklimaks, karena perselisihan antaranggota keluarga sudah selesai didamaikan',
+          'Resolusi, karena usaha kedai kopi sudah berjalan lancar',
+          'Koda, karena berupa nasihat penutup pengarang'
         ],
         correct: 1,
-        explanation: 'Mulai munculnya perbedaan sikap yang memicu ketegangan antartokoh merupakan tahap pemunculan konflik (rising action).'
+        explanation: 'Mulai munculnya pertentangan sikap yang memicu ketegangan cerita menandai tahap pemunculan konflik (rising action).'
       },
       {
         id: 25,
         topic: 'Cerpen',
         indicator: 'Menentukan amanat tersirat dari kisah tokoh',
         passage: SHARED_PASSAGES_B.cerp2,
-        question: 'Amanat tersirat yang dapat dipetik dari dilema yang dialami tokoh Tari pada Paragraf 3 Wacana 6 Paket B adalah...',
+        question: 'Pesan moral tersirat yang paling relevan dengan dilema tokoh Tari pada Paragraf 3 kutipan cerpen tersebut adalah...',
         options: [
-          'Persahabatan sejati menuntut kita menutup mata terhadap segala bentuk kecurangan.',
-          'Kejujuran dan integritas tetap harus ditegakkan secara bijaksana meskipun diuji oleh kedekatan emosional dengan orang terdekat.',
-          'Mengikuti lomba menulis esai hanya akan merusak hubungan pertemanan di sekolah.',
-          'Guru seharusnya tidak mengadakan perlombaan karya tulis di sekolah.',
-          'Kesulitan membeli buku membenarkan seseorang menyalin karya orang lain.'
+          'Persahabatan mengharuskan seseorang membiarkan kecurangan demi menjaga keakraban.',
+          'Kejujuran dan integritas tetap perlu dijunjung dengan bijaksana sekalipun dihadapkan pada rasa sungkan atau balas budi kepada sahabat.',
+          'Mengikuti kompetisi menulis hanya akan merusak hubungan pertemanan.',
+          'Sekolah sebaiknya meniadakan lomba karya tulis agar siswa tidak terbebani.',
+          'Keterbatasan biaya membenarkan tindakan menyalin karya orang lain.'
         ],
         correct: 1,
-        explanation: 'Dilema Tari mengajarkan pentingnya menjaga kejujuran dan integritas meskipun menghadapi ujian rasa sungkan terhadap sahabat.'
+        explanation: 'Dilema Tari menekankan pentingnya menjaga kejujuran dan integritas meski berhadapan dengan kedekatan emosional.'
       },
       {
         id: 26,
         topic: 'Cerpen',
         indicator: 'Menafsirkan makna simbolik benda dalam cerpen',
         passage: SHARED_PASSAGES_B.cerp2,
-        question: 'Benda <em>sepucuk surat bertanggal tiga puluh tahun silam</em> dan <em>album foto yang warnanya mulai memudar</em> pada Paragraf 1 Wacana 6 Paket B berfungsi secara simbolik untuk...',
+        question: 'Keberadaan <em>sepucuk surat bertanggal tiga puluh tahun silam</em> dan <em>album foto yang warnanya mulai memudar</em> pada Paragraf 1 kutipan cerpen tersebut berfungsi secara simbolik sebagai...',
         options: [
-          'Menunjukkan bahwa rumah dinas tersebut tidak pernah dibersihkan oleh penghuninya',
-          'Menghadirkan jejak kenangan masa lalu dan ikatan persahabatan yang tetap hidup di ingatan tokoh Ayah meski waktu telah lama berlalu',
-          'Menandakan bahwa tokoh Ayah bekerja sebagai petugas pengantar surat di stasiun',
-          'Membuktikan bahwa rumah kayu tersebut sudah tidak layak huni lagi',
-          'Menggambarkan kemajuan teknologi percetakan foto pada masa kini'
+          'Tanda bahwa rumah dinas tersebut sudah lama tidak dibersihkan penghuninya',
+          'Penanda kenangan masa lalu dan persahabatan lama yang tetap hidup dalam ingatan tokoh Ayah meski waktu telah berjalan panjang',
+          'Bukti bahwa tokoh Ayah pernah bekerja sebagai kurir surat di stasiun',
+          'Petunjuk bahwa konstruksi rumah kayu sudah tidak aman dihuni',
+          'Gambaran perkembangan teknologi cetak foto masa kini'
         ],
         correct: 1,
-        explanation: 'Surat lama dan album foto yang memudar menjadi simbol memori masa lalu dan ikatan persahabatan yang abadi.'
+        explanation: 'Surat berusia tiga puluh tahun dan album foto memudar melambangkan ingatan masa silam serta ikatan persahabatan yang bertahan.'
       },
 
       // Berita (27-36)
@@ -2793,13 +2809,13 @@
         topic: 'Berita',
         indicator: 'Menentukan struktur piramida terbalik teks berita',
         passage: SHARED_PASSAGES_B.ber1,
-        question: 'Berdasarkan struktur piramida terbalik teks berita, Paragraf 1 Wacana 7 Paket B menempati bagian...',
+        question: 'Dalam pola piramida terbalik teks berita, Paragraf 1 berita tentang rumah pompa pesisir berfungsi sebagai...',
         options: [
-          'Lead (teras berita), karena memuat inti peristiwa secara ringkas meliputi unsur siapa, apa, di mana, dan kapan',
-          'Headline (judul berita), karena berupa frasa singkat di atas paragraf',
-          'Body (tubuh berita), karena merinci penataan kawasan wisata kota lama',
-          'Leg (ekor berita), karena berisi informasi tambahan mengenai moratorium biota laut',
-          'Opini redaksi, karena memuat komentar subjektif wartawan'
+          'Lead (teras berita), karena memuat inti peristiwa utama secara ringkas mencakup unsur siapa, apa, di mana, dan kapan',
+          'Headline (judul berita), karena berupa frasa singkat di bagian atas',
+          'Body (tubuh berita), karena menguraikan penataan kawasan wisata kota lama',
+          'Leg (ekor berita), karena memuat informasi tambahan mengenai moratorium biota laut',
+          'Tajuk rencana, karena berisi pandangan redaksi terhadap cuaca ekstrem'
         ],
         correct: 0,
         explanation: 'Paragraf pembuka yang merangkum pelaku, tindakan, lokasi, dan waktu merupakan Lead (teras berita).'
@@ -2809,144 +2825,144 @@
         topic: 'Berita',
         indicator: 'Menentukan isi pokok teks berita',
         passage: SHARED_PASSAGES_B.ber1,
-        question: 'Pernyataan yang paling sesuai dengan isi pokok Paragraf 1 dan 2 Wacana 7 Paket B adalah...',
+        question: 'Inti informasi yang sesuai dengan Paragraf 1 dan 2 berita tentang rumah pompa pesisir adalah...',
         options: [
-          'Rumah pompa pengendali banjir hanya dioperasikan apabila listrik di kawasan pesisir padam.',
-          'Pengoperasian serentak 42 rumah pompa yang terhubung ke pusat kendali debit air mampu membuang genangan pasang dari permukiman ke laut dalam waktu kurang dari dua jam.',
-          'Penataan kawasan kota lama menyebabkan kunjungan wisatawan turun sebesar 40 persen.',
-          'Kabel udara di kawasan pesisir dibiarkan terpasang di atas jalur pejalan kaki.',
-          'Seniman lokal dilarang memamerkan karyanya di kawasan wisata kota lama.'
+          'Rumah pompa pengendali banjir baru diaktifkan jika listrik pesisir padam.',
+          'Pengoperasian serentak 42 rumah pompa yang terhubung ke pusat kendali debit air mampu menyurutkan genangan pasang dari permukiman ke laut dalam waktu kurang dari dua jam.',
+          'Penataan kawasan kota lama mengakibatkan jumlah wisatawan turun 40 persen.',
+          'Jaringan kabel udara di kawasan pesisir dibiarkan melintang di atas trotoar.',
+          'Seniman lokal dilarang menggelar pameran di kawasan wisata kota lama.'
         ],
         correct: 1,
-        explanation: 'Sesuai Paragraf 2, 42 rumah pompa mempercepat pembuangan genangan dari permukiman ke laut dalam waktu kurang dari dua jam.'
+        explanation: 'Paragraf 2 menjelaskan bahwa 42 rumah pompa mempercepat pembuangan genangan air pasang dari permukiman ke laut dalam waktu kurang dari dua jam.'
       },
       {
         id: 29,
         topic: 'Berita',
         indicator: 'Memprediksi konsekuensi logis jika program dihentikan',
         passage: SHARED_PASSAGES_B.ber1,
-        question: 'Konsekuensi logis yang paling mungkin terjadi apabila pengoperasian 42 unit rumah pompa tersebut dihentikan total saat hujan deras dan pasang air laut (rob) terjadi bersamaan adalah...',
+        question: 'Akibat logis yang paling mungkin muncul apabila pengoperasian 42 unit rumah pompa dihentikan total saat hujan lebat bersamaan dengan pasang air laut (rob) adalah...',
         options: [
-          'Permukaan air laut di pesisir utara akan surut dengan sendirinya tanpa bantuan pompa.',
-          'Genangan air pasang dan limpasan hujan akan tertahan di kawasan permukiman pesisir sehingga memicu banjir genangan yang meluas dan lama surut.',
-          'Saluran drainase kota akan otomatis melebar untuk menampung seluruh debit air pasang.',
-          'Warga pesisir tidak lagi membutuhkan peringatan dini cuaca dari pemerintah.',
-          'Jalur pejalan kaki di kawasan kota lama akan berubah menjadi saluran sungai permanen.'
+          'Permukaan air laut di pesisir utara akan surut otomatis tanpa pemompaan.',
+          'Air pasang dan limpasan hujan akan tertahan di permukiman pesisir sehingga memicu genangan banjir yang lebih luas dan lambat surut.',
+          'Saluran drainase kota akan melebar sendiri untuk menampung seluruh air rob.',
+          'Warga pesisir tidak lagi memerlukan informasi peringatan dini cuaca.',
+          'Jalur pejalan kaki di kawasan kota lama akan berubah menjadi kanal permanen.'
         ],
         correct: 1,
-        explanation: 'Tanpa rumah pompa, air rob dan air hujan akan tertahan di daratan sehingga menimbulkan banjir yang meluas.'
+        explanation: 'Tanpa rumah pompa, air rob dan hujan akan tertahan di daratan sehingga memperluas dan memperlama genangan banjir.'
       },
       {
         id: 30,
         topic: 'Berita',
         indicator: 'Menilai relevansi tindakan mitigasi bencana dengan temuan berita',
         passage: SHARED_PASSAGES_B.ber1,
-        question: 'Berdasarkan temuan hambatan evakuasi pada Paragraf 3 Wacana 7 Paket B, langkah mitigasi bencana yang PALING relevan dilakukan adalah...',
+        question: 'Menanggapi kendala evakuasi malam hari pada Paragraf 3 berita tentang rumah pompa pesisir, upaya mitigasi yang paling tepat dilakukan adalah...',
         options: [
-          'Membangun pusat perbelanjaan bertingkat di sepanjang garis pantai.',
-          'Memasang rambu penunjuk arah evakuasi reflektif atau bercahaya mandiri serta menyediakan penerangan darurat bertenaga baterai/surya di jalur evakuasi.',
-          'Melarang warga tinggal di wilayah pesisir pada malam hari.',
-          'Mengganti seluruh rumah pompa dengan tanggul pasir sementara.',
-          'Menunda proses evakuasi warga hingga aliran listrik dari pusat kembali menyala.'
+          'Mendirikan pusat perbelanjaan bertingkat di sepanjang garis pantai.',
+          'Memasang rambu jalur evakuasi reflektif atau bercahaya mandiri serta menyediakan lampu darurat mandiri di sepanjang rute evakuasi.',
+          'Melarang penduduk bermukim di kawasan pesisir pada malam hari.',
+          'Mengganti seluruh rumah pompa dengan tanggul tanah sementara.',
+          'Menunda evakuasi warga sampai pasokan listrik utama kembali normal.'
         ],
         correct: 1,
-        explanation: 'Hambatan pada Paragraf 3 adalah listrik padam dan rambu tidak terlihat dalam gelap; solusinya adalah rambu reflektif/bercahaya mandiri dan lampu darurat.'
+        explanation: 'Kendala pada Paragraf 3 adalah pemadaman listrik dan rambu yang gelap; pemasangan rambu reflektif/bercahaya mandiri dan lampu darurat menjawab langsung masalah tersebut.'
       },
       {
         id: 31,
         topic: 'Berita',
         indicator: 'Memasangkan informasi dengan kategori program/dampak',
         passage: SHARED_PASSAGES_B.ber1,
-        question: 'Pasangan kategori informasi dan fakta yang tepat pada penataan kawasan wisata dalam Paragraf 2 Wacana 7 Paket B adalah...',
+        question: 'Pengelompokan langkah program dan dampak yang tepat pada penataan kawasan wisata di Paragraf 2 berita tersebut adalah...',
         options: [
-          'Kategori Langkah Penataan: Kunjungan wisata naik 40 persen; Kategori Dampak: Pelebaran jalur pejalan kaki.',
-          'Kategori Langkah Penataan: Pemindahan kabel udara ke bawah tanah dan pelebaran jalur pejalan kaki; Kategori Dampak: Kunjungan wisata naik 40% dan ruang pamer tetap seniman lokal.',
-          'Kategori Kendala Teknis: Seniman lokal menolak memanfaatkan ruang pamer.',
-          'Kategori Dampak Negatif: Kawasan kota lama menjadi sepi pengunjung.',
-          'Kategori Tujuan Utama: Mengalihkan fungsi rumah pompa menjadi galeri seni.'
+          'Langkah Program: Kunjungan wisata naik 40 persen; Dampak: Pelebaran jalur pejalan kaki.',
+          'Langkah Program: Pemindahan kabel udara ke bawah tanah dan pelebaran jalur pejalan kaki; Dampak: Kunjungan wisata naik 40% dan tersedianya ruang pamer tetap bagi seniman lokal.',
+          'Kendala Teknis: Seniman lokal enggan memakai ruang pamer tetap.',
+          'Dampak Negatif: Kawasan kota lama kehilangan pengunjung.',
+          'Tujuan Utama: Mengubah fungsi rumah pompa menjadi ruang pamer seni.'
         ],
         correct: 1,
-        explanation: 'Pemindahan kabel dan pelebaran trotoar adalah langkah penataan; kenaikan wisatawan 40% dan ruang pamer seniman adalah dampaknya.'
+        explanation: 'Pemindahan kabel dan pelebaran trotoar merupakan langkah penataan; kenaikan kunjungan 40% dan ruang pamer seniman merupakan dampaknya.'
       },
       {
         id: 32,
         topic: 'Berita',
         indicator: 'Menentukan makna istilah kebijakan dalam berita',
         passage: SHARED_PASSAGES_B.ber1,
-        question: 'Makna istilah <em>moratorium</em> pada Paragraf 3 Wacana 7 Paket B adalah...',
+        question: 'Kata <em>moratorium</em> pada Paragraf 3 berita tentang rumah pompa pesisir mengandung arti...',
         options: [
-          'Pemberian izin penangkapan benih biota laut secara bebas tanpa batas kuota',
-          'Penangguhan atau penghentian sementara suatu aktivitas untuk tujuan konservasi atau evaluasi tertentu',
-          'Pembangunan pelabuhan ekspor hasil perikanan berskala internasional',
-          'Penurunan tarif pajak bagi kapal penangkap ikan di perairan rawan',
-          'Penelitian laboratorium untuk mempercepat pertumbuhan benih ikan'
+          'Pemberian izin penangkapan benih biota laut secara bebas tanpa batas',
+          'Penangguhan atau penghentian sementara suatu kegiatan demi konservasi atau peninjauan',
+          'Pembangunan pelabuhan ekspor hasil perikanan berskala besar',
+          'Pengurangan tarif pajak bagi kapal nelayan di perairan rawan',
+          'Uji coba laboratorium untuk mempercepat pemijahan benih ikan'
         ],
         correct: 1,
-        explanation: 'Moratorium berarti penangguhan atau penghentian sementara suatu kegiatan.'
+        explanation: '<em>Moratorium</em> berarti penangguhan atau penghentian sementara suatu aktivitas.'
       },
       {
         id: 33,
         topic: 'Berita',
         indicator: 'Menganalisis hubungan makna antarkalimat dalam berita',
         passage: SHARED_PASSAGES_B.ber2,
-        question: 'Hubungan makna antara kalimat pertama dan kalimat kedua pada Paragraf 2 Wacana 8 Paket B (yang ditandai konjungsi <strong>Meskipun demikian</strong> dan kalimat sesudahnya) secara berurutan adalah...',
+        question: 'Pertalian makna antara kalimat pertama dan kalimat kedua pada Paragraf 2 berita tentang internet satelit dan sampah plastik (yang ditandai ungkapan <strong>Meskipun demikian</strong> dan kalimat berikutnya) adalah...',
         options: [
           'Hubungan sebab-akibat dan hubungan syarat',
-          'Hubungan pertentangan/konsesif dan hubungan penjelasan/sebab',
+          'Hubungan pertentangan/konsesif dan hubungan penjelasan sebab',
           'Hubungan urutan waktu dan hubungan tujuan',
           'Hubungan perbandingan dan hubungan pengandaian',
           'Hubungan penambahan dan hubungan simpulan'
         ],
         correct: 1,
-        explanation: '"Meskipun demikian" menyatakan pertentangan (harga pokok belum turun), dan kalimat berikutnya menjelaskan sebabnya (rantai distribusi panjang).'
+        explanation: '"Meskipun demikian" menandai pertentangan (harga pokok belum turun), lalu kalimat kedua menguraikan penyebabnya (rantai distribusi panjang).'
       },
       {
         id: 34,
         topic: 'Berita',
         indicator: 'Menggabungkan gagasan antarparagraf berita',
         passage: SHARED_PASSAGES_B.ber2,
-        question: 'Simpulan yang menggabungkan gagasan Paragraf 1 dan Paragraf 2 Wacana 8 Paket B secara padu adalah...',
+        question: 'Simpulan yang memadukan gagasan Paragraf 1 dan Paragraf 2 berita tentang internet satelit secara menyeluruh adalah...',
         options: [
-          'Layanan internet satelit hanya dimanfaatkan oleh puskesmas pembantu tanpa menyentuh sektor pendidikan.',
-          'Perluasan akses internet satelit ke 120 desa terpencil berhasil mendukung layanan konsultasi kesehatan jarak jauh dan pembelajaran daring, meski belum otomatis menurunkan harga pangan akibat panjangnya rantai distribusi.',
-          'Siswa di wilayah kepulauan tidak lagi membutuhkan kehadiran guru setelah adanya internet satelit.',
-          'Pembangunan jaringan satelit menjadi penyebab utama tingginya biaya angkut barang antarpulau.',
-          'Harga bahan pokok di pulau terpencil turun drastis berkat layanan konsultasi daring.'
+          'Akses internet satelit hanya dipakai puskesmas pembantu tanpa berdampak pada sekolah.',
+          'Perluasan jaringan internet satelit ke 120 desa terpencil membantu layanan konsultasi kesehatan jarak jauh dan pembelajaran daring, tetapi belum otomatis menurunkan harga pangan karena rantai distribusi masih panjang.',
+          'Peserta didik di wilayah kepulauan tidak lagi memerlukan pengajar setelah jaringan satelit hadir.',
+          'Pembangunan internet satelit memicu naiknya ongkos angkut barang antarpulau.',
+          'Harga kebutuhan pokok di pulau terpencil turun signifikan akibat layanan konsultasi daring.'
         ],
         correct: 1,
-        explanation: 'Simpulan B memadukan perluasan internet satelit (P1), manfaat kesehatan & pendidikan, serta catatan harga pangan (P2).'
+        explanation: 'Simpulan B menyatukan perluasan internet satelit (P1), manfaat kesehatan & pembelajaran, serta catatan harga pangan (P2).'
       },
       {
         id: 35,
         topic: 'Berita',
         indicator: 'Menerapkan strategi dari isi teks berita pada konteks baru',
         passage: SHARED_PASSAGES_B.ber2,
-        question: 'Jika OSIS di sekolahmu ingin mengadopsi keberhasilan program pada Paragraf 3 Wacana 8 Paket B untuk menekan sampah plastik kantin, langkah paling tepat adalah...',
+        question: 'Apabila pengurus OSIS hendak meniru praktik baik pada Paragraf 3 berita tersebut untuk mengurangi sampah plastik di lingkungan sekolah, tindakan yang paling sesuai adalah...',
         options: [
-          'Menutup seluruh kantin sekolah selama satu semester penuh.',
-          'Mewajibkan penggunaan wadah makan guna ulang, menyediakan titik isi ulang air minum gratis, serta menggelar kompetisi poin kebersihan antarkelas.',
-          'Membeli mesin pembakar sampah plastik berskala industri di lapangan sekolah.',
-          'Mewajibkan siswa membeli botol plastik baru setiap hari di koperasi.',
-          'Menyerahkan seluruh pengelolaan sampah kantin tanpa melibatkan siswa.'
+          'Menutup operasional kantin sekolah selama satu semester.',
+          'Mewajibkan pemakaian wadah makan guna ulang, menyediakan stasiun isi ulang air minum gratis, dan mengadakan sistem poin kebersihan antarkelas.',
+          'Mengoperasikan mesin pembakar sampah plastik di tengah lapangan sekolah.',
+          'Mewajibkan siswa membeli air minum kemasan plastik baru setiap hari.',
+          'Menangani sampah kantin secara tertutup tanpa melibatkan siswa.'
         ],
         correct: 1,
-        explanation: 'Langkah B menerapkan secara utuh ketiga strategi dari Paragraf 3 Wacana 8.'
+        explanation: 'Pilihan B mengadopsi ketiga langkah konkret dari Paragraf 3 Wacana 8 secara tepat.'
       },
       {
         id: 36,
         topic: 'Berita',
         indicator: 'Menilai kecukupan informasi teks berita',
         passage: SHARED_PASSAGES_B.ber2,
-        question: 'Evaluasi yang paling tepat mengenai informasi pada Paragraf 1 dan 2 Wacana 8 Paket B adalah...',
+        question: 'Penilaian yang paling tepat terhadap kelengkapan informasi pada Paragraf 1 dan 2 berita tentang internet satelit adalah...',
         options: [
-          'Paragraf 1 memuat unsur <em>Siapa, Apa, Di mana,</em> dan <em>Kapan</em> secara jelas, sementara Paragraf 2 melengkapinya dengan unsur <em>Bagaimana</em> manfaat serta kendala di lapangan.',
-          'Berita tidak memuat unsur <em>Apa</em> karena tidak menyebutkan jenis program yang diluncurkan.',
-          'Berita hanya berisi opini subjektif warga tanpa data jumlah desa penerima layanan.',
-          'Unsur <em>Kapan</em> tidak tercantum pada Paragraf 1.',
-          'Paragraf 2 bertentangan sepenuhnya dengan tujuan pembangunan internet satelit.'
+          'Paragraf 1 menyajikan unsur pokok peristiwa (pelaku, program, lokasi, dan waktu), sedangkan Paragraf 2 memperjelas pemanfaatan program serta kendala harga pangan di lapangan.',
+          'Berita kehilangan unsur <em>Apa</em> karena tidak menyebutkan jenis layanan yang diperluas.',
+          'Berita hanya memuat opini warga tanpa mencantumkan jumlah desa sasaran.',
+          'Unsur <em>Kapan</em> tidak disebutkan pada Paragraf 1.',
+          'Paragraf 2 menolak sepenuhnya manfaat pembangunan jaringan internet satelit.'
         ],
         correct: 0,
-        explanation: 'Paragraf 1 menyajikan unsur pokok peristiwa (Kementerian, internet satelit ke 120 desa terpencil, Senin pagi) dan Paragraf 2 merinci pemanfaatan serta kendalanya.'
+        explanation: 'Paragraf 1 merangkum inti kejadian (Kementerian, internet satelit ke 120 desa terpencil, Senin pagi) dan Paragraf 2 menguraikan manfaat serta kendalanya.'
       },
 
       // Eksplanasi (37-45)
@@ -2955,144 +2971,144 @@
         topic: 'Eksplanasi',
         indicator: 'Menganalisis makna istilah teknis & hubungan antarkonsep',
         passage: SHARED_PASSAGES_B.eksp1,
-        question: 'Hubungan sebab-akibat antarkonsep pada proses sedimentasi sungai dalam Wacana 9 Paket B adalah...',
+        question: 'Rangkaian sebab-akibat dalam proses sedimentasi sungai pada teks eksplanasi tersebut yang paling tepat adalah...',
         options: [
-          'Bertambahnya kapasitas tampung air sungai menyebabkan terhambatnya aliran air di daerah hulu.',
-          'Pembukaan lahan hulu memicu erosi material padat yang kemudian mengendap ketika arus sungai melambat di hilir sehingga dasar sungai mendangkal dan kapasitas tampung air berkurang.',
-          'Terasering konservasi di lereng bukit mempercepat pengendapan kerikil di dasar sungai.',
-          'Pendangkalan dasar sungai meningkatkan kecepatan arus air menuju muara laut.',
-          'Sublimasi air sungai menyebabkan lumpur dan pasir mengeras menjadi batuan vulkanik.'
+          'Meningkatnya daya tampung sungai menyebabkan arus air di hulu tertahan.',
+          'Pembukaan lahan di hulu memicu erosi material padat yang mengendap saat arus melambat di hilir sehingga dasar sungai mendangkal dan daya tampung air menurun.',
+          'Terasering di lereng bukit mempercepat pengendapan kerikil di alur sungai.',
+          'Pendangkalan dasar sungai mempercepat laju aliran air menuju laut.',
+          'Sublimasi air sungai mengubah lumpur dan pasir menjadi batuan beku.'
         ],
         correct: 1,
-        explanation: 'Alur kausalitas Paragraf 1–2: erosi hulu -> arus melambat di hilir -> sedimentasi/pengendapan -> pendangkalan -> kapasitas tampung air menurun.'
+        explanation: 'Alur kausalitas Paragraf 1–2: erosi hulu -> arus melambat di hilir -> pengendapan/sedimentasi -> pendangkalan -> kapasitas tampung air berkurang.'
       },
       {
         id: 38,
         topic: 'Eksplanasi',
         indicator: 'Mengevaluasi pola penyajian berdasarkan struktur teks eksplanasi',
         passage: SHARED_PASSAGES_B.eksp1,
-        question: 'Evaluasi pola penyajian ketiga paragraf pada Wacana 9 Paket B berdasarkan struktur teks eksplanasi adalah...',
+        question: 'Jika ditinjau dari struktur teks eksplanasi, susunan Paragraf 1, 2, dan 3 pada teks tentang sedimentasi sungai menunjukkan...',
         options: [
-          'Paragraf 1 adalah interpretasi, Paragraf 2 adalah pernyataan umum, dan Paragraf 3 adalah deretan penjelas.',
-          'Paragraf 1 menyajikan pernyataan umum (definisi & latar penyebab), Paragraf 2 menyajikan deretan penjelas (proses kausalitas), dan Paragraf 3 menyajikan interpretasi/ulasan akhir.',
-          'Ketiga paragraf merupakan teks persuasi karena diakhiri kalimat ajakan langsung.',
-          'Paragraf 3 berisi berita kecelakaan akibat banjir bandang di daerah hilir.',
-          'Wacana 9 menggunakan sudut pandang orang pertama pelaku utama.'
+          'Paragraf 1 berupa interpretasi, Paragraf 2 berupa pernyataan umum, dan Paragraf 3 berupa deretan penjelas.',
+          'Paragraf 1 berupa pernyataan umum (definisi & latar penyebab), Paragraf 2 berupa deretan penjelas (rangkaian proses kausalitas), dan Paragraf 3 berupa interpretasi/ulasan akhir.',
+          'Seluruh paragraf berbentuk persuasi karena memuat seruan tindakan langsung.',
+          'Paragraf 3 berisi laporan berita peristiwa banjir di wilayah hilir.',
+          'Wacana 9 memakai sudut pandang orang pertama pelaku utama.'
         ],
         correct: 1,
-        explanation: 'Struktur Wacana 9 tersusun runtut: Pernyataan Umum (P1) -> Deretan Penjelas (P2) -> Interpretasi (P3).'
+        explanation: 'Wacana 9 mengikuti alur struktur eksplanasi: Pernyataan Umum (P1) -> Deretan Penjelas (P2) -> Interpretasi (P3).'
       },
       {
         id: 39,
         topic: 'Eksplanasi',
         indicator: 'Menganalisis kaidah kebahasaan teks eksplanasi',
         passage: SHARED_PASSAGES_B.eksp1,
-        question: 'Analisis kaidah kebahasaan yang paling akurat berdasarkan kutipan Wacana 9 Paket B adalah...',
+        question: 'Ciri kebahasaan teks eksplanasi yang tampak pada teks tentang sedimentasi sungai ditandai oleh...',
         options: [
-          'Teks didominasi oleh majas hiperbola dan kalimat tanya retoris untuk memengaruhi emosi.',
-          'Teks memuat istilah ilmiah (<em>sedimentasi, erosi, terasering, sublimasi</em>) serta penanda hubungan kausalitas (<em>akibat, sehingga, karena</em>).',
-          'Seluruh kalimat menggunakan kata ganti orang pertama agar terasa seperti pengalaman pribadi.',
-          'Kata <em>mengendap</em> merupakan verba relasional penghubung subjek dan pelengkap.',
-          'Teks menggunakan bahasa percakapan tidak baku agar mudah dipahami.'
+          'Dominasi majas hiperbola dan kalimat tanya retoris untuk menggugah emosi.',
+          'Pemakaian istilah teknis keilmuan (<em>sedimentasi, erosi, terasering, sublimasi</em>) serta konjungsi kausalitas (<em>akibat, sehingga, karena</em>).',
+          'Penggunaan kata ganti orang pertama pada hampir setiap kalimat.',
+          'Fungsi kata <em>mengendap</em> sebagai verba relasional penghubung subjek dan pelengkap.',
+          'Penggunaan bahasa gaul agar mudah dibaca kalangan remaja.'
         ],
         correct: 1,
-        explanation: 'Teks eksplanasi ditandai penggunaan kosakata teknis keilmuan dan konjungsi kausalitas.'
+        explanation: 'Teks eksplanasi memanfaatkan istilah keilmuan dan konjungsi penanda sebab-akibat.'
       },
       {
         id: 40,
         topic: 'Eksplanasi',
         indicator: 'Merangkum isi teks eksplanasi sesuai urutan struktur',
         passage: SHARED_PASSAGES_B.eksp1,
-        question: 'Rangkuman yang paling tepat merangkum inti pembahasan sedimentasi sungai pada Wacana 9 Paket B sesuai urutan strukturnya adalah...',
+        question: 'Rumusan ringkasan yang paling tepat mengenai sedimentasi sungai pada teks eksplanasi tersebut sesuai urutan strukturnya adalah...',
         options: [
-          'Metode pengeringan beku merupakan satu-satunya cara untuk mencegah pendangkalan sungai.',
-          'Sedimentasi sungai adalah pengendapan material padat akibat erosi hulu dan melambatnya arus hilir yang memperdangkal dasar sungai serta menurunkan kapasitas tampung air, sehingga pengendalian banjir memerlukan pemulihan vegetasi hulu.',
-          'Pembukaan lahan lereng perbukitan tidak memiliki hubungan dengan luapan air di wilayah hilir.',
-          'Pembangunan tanggul beton di hilir sudah cukup untuk menghentikan erosi tanah di pegunungan.',
-          'Kecepatan arus sungai di daerah dataran rendah selalu lebih deras daripada di pegunungan.'
+          'Pengeringan beku merupakan satu-satunya metode untuk mengatasi pendangkalan sungai.',
+          'Sedimentasi sungai ialah pengendapan material padat akibat erosi hulu dan melambatnya arus di hilir yang memperdangkal sungai serta menurunkan kapasitas tampung air, sehingga pengendalian banjir menuntut pemulihan vegetasi hulu.',
+          'Pembukaan lahan di lereng bukit tidak berkaitan dengan luapan air di daerah hilir.',
+          'Pembuatan tanggul di hilir sudah cukup mengatasi erosi tanah di lereng pegunungan.',
+          'Arus sungai di dataran rendah selalu lebih deras dibandingkan di daerah hulu.'
         ],
         correct: 1,
-        explanation: 'Rangkuman B memuat definisi (P1), proses pengendapan & dampak (P2), serta simpulan pemulihan vegetasi hulu (P3).'
+        explanation: 'Ringkasan B mencakup definisi (P1), proses dan dampak (P2), serta simpulan pentingnya pemulihan vegetasi hulu (P3).'
       },
       {
         id: 41,
         topic: 'Eksplanasi',
         indicator: 'Menyusun kerangka alur sebab-akibat teks eksplanasi',
         passage: SHARED_PASSAGES_B.eksp2,
-        question: 'Berdasarkan Paragraf 1 dan 2 Wacana 10 Paket B, urutan tahapan terjadinya gelombang tsunami tektonik yang paling runtut adalah...',
+        question: 'Berdasarkan uraian Paragraf 1 dan 2 teks eksplanasi tentang tsunami dan La Nina, urutan proses terjadinya tsunami tektonik yang paling runtut adalah...',
         options: [
-          '(1) Gempa besar memicu patahan vertikal dasar laut -> (2) Kolom air laut terdorong dan berpindah dalam volume besar -> (3) Gelombang merambat cepat di laut dalam -> (4) Gelombang melambat dan menjulang tinggi saat memasuki pantai dangkal.',
-          '(1) Gelombang menjulang tinggi di laut dalam -> (2) Gempa tektonik terjadi di daratan -> (3) Angin pasat mendorong air ke tengah samudra -> (4) Pantai menjadi dangkal.',
-          '(1) Suhu muka laut mendingin -> (2) Dasar samudra mengalami patahan vertikal -> (3) Awan hujan berkumpul di pantai -> (4) Gelombang surut sepenuhnya.',
-          '(1) Pantai dangkal menahan angin pasat -> (2) Kolom air laut turun ke dasar bumi -> (3) Gelombang melambat di tengah samudra -> (4) Terjadi hujan lebat.',
-          '(1) Lempeng tektonik berhenti bergerak -> (2) Permukaan air laut tetap tenang -> (3) Gelombang merambat lambat di pantai -> (4) Terjadi kemarau panjang.'
+          '[1] Gempa besar memicu patahan vertikal dasar laut -> [2] Kolom air laut berpindah dalam volume besar -> [3] Gelombang merambat cepat di laut dalam -> [4] Gelombang melambat dan meninggi di perairan pantai dangkal.',
+          '[1] Gelombang meninggi di laut dalam -> [2] Gempa tektonik terjadi di daratan -> [3] Angin pasat mendorong air ke tengah laut -> [4] Pantai menjadi dangkal.',
+          '[1] Suhu muka laut mendingin -> [2] Dasar samudra patah vertikal -> [3] Awan hujan berkumpul di pantai -> [4] Gelombang surut total.',
+          '[1] Pantai dangkal menahan angin pasat -> [2] Kolom air laut turun ke dasar bumi -> [3] Gelombang melambat di tengah laut -> [4] Hujan lebat turun.',
+          '[1] Lempeng tektonik berhenti bergerak -> [2] Permukaan laut tetap tenang -> [3] Gelombang merambat lambat di pantai -> [4] Kemarau panjang terjadi.'
         ],
         correct: 0,
-        explanation: 'Alur proses sesuai Paragraf 1–2: gempa/patahan vertikal dasar laut -> perpindahan kolom air -> rambatan cepat di laut dalam -> melambat & meninggi di pantai dangkal.'
+        explanation: 'Proses tsunami tektonik berawal dari gempa/patahan vertikal dasar laut -> perpindahan kolom air -> rambatan cepat di laut dalam -> melambat dan meninggi di pantai dangkal.'
       },
       {
         id: 42,
         topic: 'Eksplanasi',
         indicator: 'Menyimpulkan mekanisme fenomena La Nina dan implikasinya',
         passage: SHARED_PASSAGES_B.eksp2,
-        question: 'Simpulan mengenai mekanisme dan implikasi fenomena La Nina berdasarkan Paragraf 2 Wacana 10 Paket B adalah...',
+        question: 'Simpulan yang paling tepat mengenai proses dan dampak La Nina berdasarkan Paragraf 2 teks eksplanasi tersebut adalah...',
         options: [
-          'Memanasnya suhu muka laut Pasifik mengurangi pembentukan awan hujan di perairan Indonesia.',
-          'Mendinginnya suhu muka laut Pasifik tengah dan timur memperkuat angin pasat sehingga awan hujan terpusat di Indonesia dan meningkatkan curah hujan serta risiko banjir dan tanah longsor.',
-          'Fenomena La Nina memicu pergeseran patahan vertikal dasar laut di zona subduksi.',
-          'Banjir dan tanah longsor di Indonesia menjadi penyebab utama mendinginnya Samudra Pasifik.',
-          'Angin pasat melemah total sehingga wilayah kepulauan mengalami kekeringan panjang.'
+          'Memanasnya suhu muka laut Pasifik mengurangi pembentukan awan hujan di wilayah Indonesia.',
+          'Mendinginnya suhu muka laut Pasifik tengah dan timur menguatkan angin pasat sehingga awan hujan terpusat di Indonesia serta menaikkan curah hujan dan risiko banjir maupun longsor.',
+          'La Nina memicu pergeseran patahan vertikal dasar laut di zona subduksi.',
+          'Banjir dan tanah longsor di Indonesia menyebabkan suhu Samudra Pasifik mendingin.',
+          'Angin pasat melemah sehingga wilayah kepulauan mengalami kekeringan berkepanjangan.'
         ],
         correct: 1,
-        explanation: 'Sesuai Paragraf 2, pendinginan Pasifik memperkuat angin pasat, memusatkan awan hujan di Indonesia, dan menaikkan curah hujan serta risiko banjir/longsor.'
+        explanation: 'Paragraf 2 menjelaskan bahwa pendinginan Pasifik memperkuat angin pasat, memusatkan awan hujan di Indonesia, dan meningkatkan curah hujan serta risiko banjir/longsor.'
       },
       {
         id: 43,
         topic: 'Eksplanasi',
         indicator: 'Menentukan tindak lanjut gagasan solusi dari teks eksplanasi',
         passage: SHARED_PASSAGES_B.eksp2,
-        question: 'Tindak lanjut gagasan solusi yang paling rasional untuk meminimalkan dampak fenomena pada Wacana 10 Paket B adalah...',
+        question: 'Langkah mitigasi lanjutan yang paling rasional untuk menekan risiko fenomena pada teks eksplanasi tentang tsunami dan La Nina adalah...',
         options: [
-          'Membangun permukiman padat tepat di bibir pantai dan lereng perbukitan curam.',
-          'Memperkuat sistem peringatan dini tsunami dan longsor, menata zona sempadan pantai, melakukan normalisasi saluran air, serta menyiapkan jalur evakuasi warga.',
-          'Menebang vegetasi pesisir dan lereng bukit agar aliran air hujan tidak terhalang.',
-          'Menghentikan seluruh aktivitas pemantauan cuaca dan seismik selama musim hujan.',
+          'Membangun permukiman padat tepat di garis pantai dan lereng perbukitan curam.',
+          'Memperkuat sistem peringatan dini tsunami dan longsor, menata sempadan pantai, menormalisasi saluran air, serta menyiapkan jalur evakuasi warga.',
+          'Menebang tanaman pelindung di pesisir dan lereng bukit agar aliran air tidak terhambat.',
+          'Menghentikan seluruh pemantauan cuaca dan kegempaan selama musim hujan.',
           'Menutup seluruh pelabuhan perikanan sepanjang tahun tanpa sistem peringatan dini.'
         ],
         correct: 1,
-        explanation: 'Peringatan dini, tata ruang sempadan pantai, normalisasi drainase, dan jalur evakuasi menjawab langsung ancaman tsunami maupun curah hujan tinggi La Nina.'
+        explanation: 'Peringatan dini, tata ruang sempadan pantai, normalisasi saluran, dan jalur evakuasi menjawab langsung potensi ancaman tsunami maupun curah hujan tinggi akibat La Nina.'
       },
       {
         id: 44,
         topic: 'Eksplanasi',
         indicator: 'Mengevaluasi gagasan penulis pada interpretasi teks eksplanasi',
         passage: SHARED_PASSAGES_B.eksp2,
-        question: 'Evaluasi yang paling tepat terhadap pernyataan penulis pada Paragraf 3 Wacana 10 Paket B adalah...',
+        question: 'Penilaian yang paling tepat terhadap isi Paragraf 3 teks eksplanasi tentang tsunami dan La Nina adalah...',
         options: [
-          'Pernyataan penutup tersebut keliru karena dinamika laut dan atmosfer tidak berpengaruh terhadap tata ruang.',
-          'Pernyataan penutup tersebut berfungsi sebagai interpretasi yang logis karena merangkum urgensi sistem mitigasi terpadu dan tata ruang ramah bencana menghadapi risiko geologis maupun iklim.',
-          'Pernyataan penutup tersebut menyimpang karena berisi dialog tokoh fiksi.',
-          'Pernyataan penutup tersebut menolak penerapan sistem peringatan dini di wilayah pesisir.',
-          'Pernyataan penutup tersebut bersifat tidak baku karena menggunakan istilah daerah.'
+          'Bagian penutup tersebut keliru karena kondisi laut dan atmosfer tidak memengaruhi tata ruang.',
+          'Bagian penutup tersebut berperan sebagai interpretasi yang tepat karena mengaitkan ancaman geologis dan iklim dengan perlunya mitigasi terpadu serta tata ruang ramah bencana.',
+          'Bagian penutup tersebut menyimpang karena memuat percakapan tokoh fiksi.',
+          'Bagian penutup tersebut menolak penerapan sistem peringatan dini di daerah pesisir.',
+          'Bagian penutup tersebut tidak baku karena menggunakan kosakata daerah.'
         ],
         correct: 1,
-        explanation: 'Paragraf 3 mensintesiskan risiko geologis (tsunami) dan iklim (La Nina) untuk menegaskan pentingnya mitigasi terpadu.'
+        explanation: 'Paragraf 3 menyimpulkan keterkaitan dinamika laut dan atmosfer untuk menegaskan perlunya sistem mitigasi terpadu dan tata ruang adaptif.'
       },
       {
         id: 45,
         topic: 'Eksplanasi',
         indicator: 'Mengevaluasi koherensi antarparagraf & penanda transisi',
         passage: SHARED_PASSAGES_B.eksp2,
-        question: 'Jika disisipkan satu kalimat transisi pada awal Paragraf 3 Wacana 10 Paket B untuk mempererat koherensi dengan Paragraf 2, kalimat manakah yang paling tepat?',
+        question: 'Kalimat penghubung yang paling padu jika diletakkan di awal Paragraf 3 teks eksplanasi tersebut untuk menyambungkan gagasan Paragraf 2 adalah...',
         options: [
-          'Sebaliknya, wilayah kepulauan Indonesia sama sekali tidak terpengaruh oleh dinamika samudra.',
-          'Kombinasi ancaman gelombang ekstrem dari dasar samudra dan lonjakan curah hujan atmosferik tersebut menuntut kesiapsiagaan berlapis di wilayah pesisir maupun perbukitan.',
-          'Oleh karena itu, seluruh masyarakat pesisir harus meninggalkan profesinya sebagai nelayan.',
-          'Meskipun demikian, pergerakan angin pasat tidak memengaruhi pembentukan awan hujan.',
-          'Di samping itu, kedalaman samudra tidak berpengaruh terhadap kecepatan rambat gelombang.'
+          'Sebaliknya, wilayah kepulauan Indonesia tidak pernah dipengaruhi dinamika samudra.',
+          'Gabungan potensi gelombang ekstrem dari dasar laut dan peningkatan curah hujan atmosferik tersebut menuntut kesiapsiagaan terpadu di kawasan pesisir maupun perbukitan.',
+          'Oleh karena itu, seluruh warga pesisir harus meninggalkan mata pencahariannya sebagai nelayan.',
+          'Meskipun demikian, pergerakan angin pasat tidak berpengaruh terhadap pembentukan awan hujan.',
+          'Di samping itu, kedalaman laut tidak memengaruhi kecepatan rambat gelombang.'
         ],
         correct: 1,
-        explanation: 'Kalimat B merangkum dua fenomena pada Paragraf 2 (gelombang tsunami & curah hujan La Nina) dan mengaitkannya dengan kesimpulan mitigasi di Paragraf 3.'
+        explanation: 'Kalimat tersebut menyatukan dua fenomena di Paragraf 2 (tsunami dan curah hujan La Nina) dengan simpulan kesiapsiagaan di Paragraf 3.'
       },
 
       // Esai (46-50)
@@ -3101,80 +3117,80 @@
         topic: 'Esai',
         indicator: 'Menafsirkan makna metafora dalam esai',
         passage: SHARED_PASSAGES_B.esai1,
-        question: 'Makna metafora <em>oase di tengah gurun kebisingan</em> pada Paragraf 1 Wacana 11 Paket B adalah...',
+        question: 'Ungkapan metaforis <em>oase di tengah gurun kebisingan</em> pada Paragraf 1 teks esai tersebut merujuk pada...',
         options: [
-          'Sumber mata air alami yang ditemukan wisatawan di tengah padang pasir',
-          'Momen ketenangan dan jeda hening yang menyegarkan serta memulihkan kejernihan pikiran di tengah tekanan kesibukan dan arus informasi yang melelahkan',
-          'Tempat hiburan malam yang ramai dikunjungi pekerja kota pada akhir pekan',
-          'Perangkat peredam suara otomatis di ruang rapat perkantoran modern',
-          'Kebiasaan menunda seluruh kewajiban pekerjaan sepanjang tahun'
+          'Sumber mata air alami yang dijumpai pelancong di padang pasir',
+          'Ruang jeda dan ketenangan yang menyegarkan serta memulihkan kejernihan berpikir di tengah kesibukan dan arus informasi yang bising',
+          'Wahana hiburan malam yang ramai dikunjungi warga kota pada akhir pekan',
+          'Alat peredam bising otomatis pada ruang kerja perkantoran modern',
+          'Kebiasaan mengabaikan seluruh tanggung jawab sepanjang tahun'
         ],
         correct: 1,
-        explanation: 'Oase melambangkan momen penyegar dan pemulih kejernihan pikiran di tengah situasi kehidupan modern yang bising dan melelahkan.'
+        explanation: 'Metafora <em>oase di tengah gurun kebisingan</em> melambangkan jeda hening yang menyegarkan dan memulihkan kejernihan batin di tengah hiruk-pikuk.'
       },
       {
         id: 47,
         topic: 'Esai',
         indicator: 'Menganalisis strategi penalaran analogi dalam esai',
         passage: SHARED_PASSAGES_B.esai1,
-        question: 'Strategi penalaran yang digunakan penulis pada kalimat pertama Paragraf 2 Wacana 11 Paket B adalah...',
+        question: 'Pola penalaran yang dipakai penulis pada kalimat pertama Paragraf 2 teks esai tersebut adalah...',
         options: [
-          'Penalaran analogi, dengan membandingkan peran kemahiran berbahasa sendiri sebagai fondasi bernalar seperti kokohnya akar yang menopang batang pohon besar dari terpaan badai',
-          'Penalaran induktif statistik berdasarkan survei kemampuan bahasa asing pelajar',
-          'Penalaran deduktif hukum yang bersifat mutlak tanpa perumpamaan kias',
-          'Penalaran kronologis yang mengurutkan sejarah perkembangan bahasa Nusantara',
-          'Penalaran otoritas dengan mengutip pernyataan pakar botani'
+          'Analogi, dengan menyamakan kekuatan kemahiran berbahasa sendiri sebagai penopang nalar seperti akar yang mengokohkan pohon besar menghadapi badai',
+          'Induktif generalisasi berdasarkan data survei penguasaan bahasa asing siswa',
+          'Deduktif silogisme hukum mutlak tanpa perbandingan kias',
+          'Kronologis yang menyusun urutan waktu perkembangan bahasa daerah',
+          'Otoritas dengan mengutip pendapat pakar kehutanan'
         ],
         correct: 0,
-        explanation: 'Membandingkan akar-batang pohon dengan fondasi bahasa sendiri bagi penguasaan bahasa asing merupakan penalaran analogi.'
+        explanation: 'Membandingkan peran penguasaan bahasa sendiri bagi kecakapan global seperti kokohnya akar menopang pohon besar merupakan penalaran analogi.'
       },
       {
         id: 48,
         topic: 'Esai',
         indicator: 'Mengevaluasi fungsi diksi figuratif dalam esai',
         passage: SHARED_PASSAGES_B.esai1,
-        question: 'Fungsi penggunaan ungkapan figuratif <em>tamu tak diundang yang paling menyita perhatian</em> pada Paragraf 2 Wacana 11 Paket B adalah...',
+        question: 'Pemakaian ungkapan figuratif <em>tamu tak diundang yang paling menyita perhatian</em> pada Paragraf 2 teks esai tersebut berfungsi untuk...',
         options: [
           'Menggambarkan gangguan pencuri yang masuk ke ruang makan rumah warga',
-          'Menyindir secara reflektif bagaimana kehadiran gawai di meja makan mengalihkan perhatian dan mengikis kehangatan komunikasi langsung antaranggota keluarga',
-          'Menjelaskan spesifikasi teknis layar ponsel pintar saat digunakan pada malam hari',
-          'Menunjukkan bahwa keluarga modern lebih gemar makan di luar rumah',
-          'Menyatakan bahwa percakapan tatap muka di meja makan sudah ketinggalan zaman'
+          'Mengkritik secara reflektif bagaimana gawai di meja makan mengalihkan fokus dan mengikis keakraban dialog langsung keluarga',
+          'Menjelaskan fitur teknis layar ponsel pintar saat malam hari',
+          'Menunjukkan bahwa keluarga perkotaan lebih suka makan di restoran',
+          'Menyatakan bahwa percakapan langsung di meja makan sudah tidak relevan'
         ],
         correct: 1,
-        explanation: 'Ungkapan figuratif tersebut melukiskan bagaimana ponsel pintar di meja makan menyita perhatian dan mengurangi keakraban keluarga.'
+        explanation: 'Ungkapan kias tersebut menyoroti bagaimana ponsel pintar menyita perhatian dan mengurangi kehangatan komunikasi keluarga.'
       },
       {
         id: 49,
         topic: 'Esai',
         indicator: 'Menilai sudut pandang dan sikap penulis dalam esai',
         passage: SHARED_PASSAGES_B.esai1,
-        question: 'Sikap dan pandangan utama penulis esai terhadap keberadaan pasar tradisional pada Paragraf 3 Wacana 11 Paket B adalah...',
+        question: 'Sikap penulis esai terhadap keberadaan pasar tradisional pada Paragraf 3 teks tersebut tampak pada pandangan bahwa...',
         options: [
-          'Menolak kehadiran seluruh pusat perbelanjaan modern di wilayah perkotaan',
-          'Reflektif dan berpihak pada keberlanjutan ruang sosial-ekonomi warga kecil dengan mengajak merawat pasar tradisional berdampingan dengan perdagangan modern',
-          'Apatis karena menganggap pasar tradisional tidak lagi memiliki peran ekonomi',
-          'Mendorong pembongkaran seluruh pasar tradisional untuk diganti bangunan perkantoran',
-          'Menganggap interaksi sosial di pasar tradisional menghambat efisiensi transaksi'
+          'Keberadaan pusat perbelanjaan modern harus dihapus dari wilayah kota.',
+          'Pasar tradisional memiliki nilai sosial yang hidup dan menopang ekonomi warga kecil sehingga perlu dirawat berdampingan dengan perdagangan modern.',
+          'Pasar tradisional sudah tidak lagi berperan dalam kehidupan ekonomi masyarakat.',
+          'Bangunan pasar tradisional sebaiknya dibongkar dan diganti gedung perkantoran.',
+          'Interaksi sosial di pasar tradisional menghambat kelancaran jual beli.'
         ],
         correct: 1,
-        explanation: 'Penulis memandang pasar tradisional secara reflektif sebagai ruang interaksi sosial hidup dan penopang ekonomi warga kecil yang perlu dirawat.'
+        explanation: 'Penulis memandang pasar tradisional secara reflektif sebagai ruang interaksi sosial sekaligus penopang ekonomi warga kecil yang layak dipertahankan berdampingan dengan perdagangan modern.'
       },
       {
         id: 50,
         topic: 'Esai',
         indicator: 'Merumuskan simpulan komprehensif keseluruhan teks esai',
         passage: SHARED_PASSAGES_B.esai1,
-        question: 'Simpulan komprehensif yang paling tepat merangkum benang merah keseluruhan gagasan dalam Wacana 11 Paket B adalah...',
+        question: 'Simpulan menyeluruh yang paling tepat merangkum alur pemikiran dalam teks esai tersebut adalah...',
         options: [
-          'Teknologi digital dan perdagangan modern harus dilarang karena selalu merusak ketenangan manusia.',
-          'Di tengah percepatan ritme hidup modern, manusia perlu menjaga kejernihan jeda berpikir, fondasi bahasa dan kehangatan interaksi keluarga, serta merawat ruang sosial-ekonomi lokal seperti pasar tradisional.',
-          'Istirahat panjang merupakan satu-satunya cara untuk meningkatkan produktivitas kerja di kota besar.',
-          'Penguasaan bahasa asing tidak lagi diperlukan apabila seseorang sudah fasih berbahasa daerah.',
-          'Pasar tradisional hanya berfungsi sebagai tempat transaksi jual beli barang kebutuhan pokok.'
+          'Perkembangan teknologi digital dan perdagangan modern harus dilarang karena selalu merusak ketenangan hidup.',
+          'Di tengah laju kehidupan modern, manusia perlu merawat jeda hening untuk kejernihan berpikir, memperkuat fondasi bahasa dan kehangatan keluarga, serta menjaga ruang sosial-ekonomi lokal seperti pasar tradisional.',
+          'Beristirahat dalam waktu lama merupakan satu-satunya cara meningkatkan produktivitas kerja di kota.',
+          'Kemampuan berbahasa asing tidak diperlukan lagi jika seseorang menguasai bahasa daerah.',
+          'Pasar tradisional semata-mata berfungsi sebagai tempat jual beli barang kebutuhan sehari-hari.'
         ],
         correct: 1,
-        explanation: 'Simpulan B menyatukan seluruh gagasan utama dari Paragraf 1 (jeda hening), Paragraf 2 (fondasi bahasa & kehangatan keluarga), dan Paragraf 3 (pasar tradisional).'
+        explanation: 'Simpulan B memadukan seluruh gagasan utama Wacana 11 dari Paragraf 1 (jeda hening), Paragraf 2 (fondasi bahasa & relasi keluarga), hingga Paragraf 3 (pasar tradisional).'
       }
     ];
 
@@ -3829,7 +3845,7 @@
       document.getElementById('q-number-badge').textContent = 'Soal ' + (currentQIdx + 1) + ' / ' + total;
       const packetBadge = document.getElementById('q-packet-badge');
       const isExamPacket = currentPacketSource === QUIZ_QUESTIONS_B;
-      packetBadge.textContent = isExamPacket ? 'Paket B • CBT' : 'Paket A • Belajar';
+      packetBadge.textContent = isExamPacket ? 'Mode CBT' : 'Mode Belajar';
       packetBadge.className = isExamPacket
         ? 'px-2.5 py-1 rounded-xl bg-rose-50 text-rose-700 border border-rose-200 font-extrabold text-xs'
         : 'px-2.5 py-1 rounded-xl bg-indigo-50 text-indigo-700 border border-indigo-200 font-extrabold text-xs';
@@ -4015,12 +4031,11 @@
         return;
       }
       const unanswered = activeQuestions.filter(function (q) { return userAnswers[q.id] === undefined; }).length;
-      const box = document.getElementById('finish-confirm-box');
-      const msg = document.getElementById('finish-confirm-msg');
-      msg.textContent = unanswered > 0
-        ? 'Masih ada ' + unanswered + ' soal belum dijawab. Yakin ingin mengakhiri dan menghitung skor?'
-        : 'Semua soal telah dijawab! Hitung skor akhir sekarang?';
-      box.classList.remove('hidden');
+      const msgEl = document.getElementById('finish-confirm-msg');
+      msgEl.textContent = unanswered > 0
+        ? 'Masih ada ' + unanswered + ' soal yang belum dijawab. Yakin ingin mengakhiri dan menghitung skor?'
+        : 'Semua soal telah terjawab. Yakin ingin mengakhiri simulasi dan menghitung skor?';
+      document.getElementById('finish-confirm-box').classList.remove('hidden');
     }
 
     function cancelFinishConfirm() {
@@ -4031,26 +4046,26 @@
       quizSubmitted = true;
       if (timerInterval) clearInterval(timerInterval);
       document.getElementById('finish-confirm-box').classList.add('hidden');
+      renderCurrentQuestion();
+      renderQuestionNavigator();
+      renderResultScreen();
+
       document.getElementById('quiz-active-workspace').classList.add('hidden');
       document.getElementById('quiz-result-screen').classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
 
+    function renderResultScreen() {
       let correctCount = 0;
       let wrongCount = 0;
       let blankCount = 0;
+      const topicStats = {};
 
-      const topicStats = {
-        Argumentasi: { total: 0, correct: 0 },
-        Persuasi: { total: 0, correct: 0 },
-        Cerpen: { total: 0, correct: 0 },
-        Berita: { total: 0, correct: 0 },
-        Eksplanasi: { total: 0, correct: 0 },
-        Esai: { total: 0, correct: 0 }
-      };
-
-      activeQuestions.forEach(function (q) {
-        if (!topicStats[q.topic]) topicStats[q.topic] = { total: 0, correct: 0 };
+      currentPacketSource.forEach(function (q) {
+        if (!topicStats[q.topic]) {
+          topicStats[q.topic] = { total: 0, correct: 0 };
+        }
         topicStats[q.topic].total++;
-
         const ans = userAnswers[q.id];
         if (ans === undefined) {
           blankCount++;
@@ -4062,63 +4077,40 @@
         }
       });
 
-      const finalScore = activeQuestions.length === 50
-        ? correctCount * 2
-        : Math.round((correctCount / activeQuestions.length) * 100);
-
+      const finalScore = Math.round((correctCount / currentPacketSource.length) * 100);
       document.getElementById('res-final-score').textContent = finalScore;
       document.getElementById('res-correct-count').textContent = correctCount;
       document.getElementById('res-wrong-count').textContent = wrongCount;
       document.getElementById('res-blank-count').textContent = blankCount;
 
-      const predBadge = document.getElementById('res-predicate-badge');
-      if (finalScore >= 90) {
-        predBadge.textContent = 'Sangat Memuaskan';
-        predBadge.className = 'inline-block px-4 py-1.5 rounded-full bg-emerald-500 text-white font-bold text-xs sm:text-sm';
-      } else if (finalScore >= 75) {
-        predBadge.textContent = 'Baik (Melampaui KKM)';
-        predBadge.className = 'inline-block px-4 py-1.5 rounded-full bg-sky-500 text-white font-bold text-xs sm:text-sm';
-      } else if (finalScore >= 60) {
-        predBadge.textContent = 'Cukup (Perlu Latihan Tambahan)';
-        predBadge.className = 'inline-block px-4 py-1.5 rounded-full bg-amber-500 text-amber-950 font-bold text-xs sm:text-sm';
-      } else {
-        predBadge.textContent = 'Perlu Penguatan Materi';
-        predBadge.className = 'inline-block px-4 py-1.5 rounded-full bg-rose-500 text-white font-bold text-xs sm:text-sm';
-      }
+      let predicate = 'Perlu Penguatan Konsep';
+      if (finalScore >= 90) predicate = 'Sangat Baik (Istimewa)';
+      else if (finalScore >= 75) predicate = 'Baik (Tuntas)';
+      else if (finalScore >= 60) predicate = 'Cukup (Perlu Latihan Lanjutan)';
+      document.getElementById('res-predicate-badge').textContent = predicate;
 
       const breakdownEl = document.getElementById('res-topic-breakdown');
-      breakdownEl.innerHTML = Object.keys(topicStats)
-        .filter(function (topicName) { return topicStats[topicName].total > 0; })
-        .map(function (topicName) {
-          const st = topicStats[topicName];
-          const pct = Math.round((st.correct / st.total) * 100);
-          let barColor = 'bg-emerald-500';
-          if (pct < 60) barColor = 'bg-rose-500';
-          else if (pct < 80) barColor = 'bg-amber-500';
+      breakdownEl.innerHTML = Object.keys(topicStats).map(function (topicName) {
+        const st = topicStats[topicName];
+        const pct = Math.round((st.correct / st.total) * 100);
+        return '<div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5">' +
+          '<div class="flex items-center justify-between text-xs font-bold">' +
+          '<span class="text-slate-800">' + topicName + '</span>' +
+          '<span class="text-indigo-700">' + st.correct + ' / ' + st.total + ' Benar (' + pct + '%)</span>' +
+          '</div>' +
+          '<div class="w-full h-2 rounded-full bg-slate-200 overflow-hidden">' +
+          '<div class="h-full bg-indigo-600 transition-all duration-300" style="width: ' + pct + '%"></div>' +
+          '</div>' +
+          '</div>';
+      }).join('');
 
-          return '<div class="space-y-1">' +
-            '<div class="flex items-center justify-between text-xs font-bold">' +
-            '<span class="text-slate-800">' + topicName + '</span>' +
-            '<span class="text-slate-600">' + st.correct + ' / ' + st.total + ' Benar (' + pct + '%)</span>' +
-            '</div>' +
-            '<div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">' +
-            '<div class="h-full ' + barColor + ' transition-all duration-500" style="width: ' + pct + '%"></div>' +
-            '</div>' +
-            '</div>';
-        }).join('');
-
-      const retryBtn = document.getElementById('btn-retry-wrong');
-      if (wrongCount + blankCount === 0) {
-        retryBtn.classList.add('hidden');
-      } else {
-        retryBtn.classList.remove('hidden');
-        retryBtn.textContent = 'Ulangi ' + (wrongCount + blankCount) + ' Soal Salah/Kosong';
-      }
-
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      const retryWrongBtn = document.getElementById('btn-retry-wrong');
+      retryWrongBtn.disabled = wrongCount === 0;
+      retryWrongBtn.classList.toggle('opacity-40', wrongCount === 0);
     }
 
     function reviewAllQuestions() {
+      activeQuestions = currentPacketSource.slice();
       currentQIdx = 0;
       document.getElementById('quiz-result-screen').classList.add('hidden');
       document.getElementById('quiz-active-workspace').classList.remove('hidden');
@@ -4127,18 +4119,21 @@
     }
 
     function retryWrongQuestions() {
-      const wrongList = activeQuestions.filter(function (q) { return userAnswers[q.id] !== q.correct; });
+      const wrongList = currentPacketSource.filter(function (q) {
+        return userAnswers[q.id] !== undefined && userAnswers[q.id] !== q.correct;
+      });
       if (wrongList.length === 0) return;
+
+      wrongList.forEach(function (q) {
+        delete userAnswers[q.id];
+      });
       activeQuestions = wrongList;
       currentQIdx = 0;
-      userAnswers = {};
-      doubtQuestions.clear();
       quizSubmitted = false;
-      quizMode = 'practice';
+      updateTopProgressBadge();
 
       document.getElementById('quiz-result-screen').classList.add('hidden');
       document.getElementById('quiz-active-workspace').classList.remove('hidden');
-      document.getElementById('quiz-timer-text').textContent = 'Mode Remedial';
       renderCurrentQuestion();
       renderQuestionNavigator();
     }
